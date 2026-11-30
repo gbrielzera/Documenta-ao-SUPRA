@@ -1,7 +1,7 @@
 # Fluxo: Atualizar Perfil/Especialidade (ATTPERFILESPEC) — versão 15
 Caminho: Fluxos > Programa Valor Versão 15 Atualizar Perfil-Especialidade
 XML: `XMLs para teste/Programa_Valor_Versão_15_Atualizar_Perfil-Especialidade.xml` | Supravizio 19.1.1 | SubProcessoId 22034 | DesenhoProcessoId 3012 | ProcessoId 695
-Órgão dono: 3000004051 - PROJETO SAIET | Responsável: DAIANY NEVES ROSA
+Órgão dono: 3000004051 - PROJETO SAIET | Responsável: NOMEAB SOBRENOMEAB SOBRENOMEAB
 Classe do subprocesso: CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadoresGrupo; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Atualizar Perfil/Especialidade (ATUALIZARPERFILESPECIALIDADE)
 
@@ -39,7 +39,7 @@ True
 
 ### [350719] EventoIntermediarioMensagem "Aviso Aprovação Centro"
 Destinatário: Gerente Favorecido Cobra (papel 278)
-Config: ListaDestinatarios=diego.soares@bbts.com.br; EnviaMensagemIndividual=true
+Config: ListaDestinatarios=nomese.sobrenomese@bbts.com.br; EnviaMensagemIndividual=true
 ModeloComunicado: Aviso Aprovação Espec
 Corpo do comunicado: Assunto: 
 [Programa Valor] Validar Especialização 

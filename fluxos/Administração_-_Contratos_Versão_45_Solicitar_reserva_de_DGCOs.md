@@ -1,7 +1,7 @@
 # Fluxo: Solicitar reserva de DGCOs (SOLICITRESERVDG) — versão 45
 Caminho: Fluxos > Administração - Contratos Versão 45 Solicitar reserva de DGCOs
 XML: `XMLs para teste/Administração_-_Contratos_Versão_45_Solicitar_reserva_de_DGCOs.xml` | Supravizio 19.1.1 | SubProcessoId 21949 | DesenhoProcessoId 3021 | ProcessoId 127
-Órgão dono: 3000003341 - CENTRO DE SERVICOS COMPARTILHADOS DE CONTRATOS | Responsável: ADIR CORDEIRO DOS SANTOS FILHO
+Órgão dono: 3000003341 - CENTRO DE SERVICOS COMPARTILHADOS DE CONTRATOS | Responsável: NOMEDK SOBRENOMEDK DOS SOBRENOMEDK SOBRENOMEDK
 Classe do subprocesso: CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadoresGrupoEnvolvido; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Solicitar reserva de DGCO (DGCO)
 
@@ -61,7 +61,7 @@ if Formulario['JURIDICA_FISICA'].Valor == "Pessoa Física":
   - NOME_DAS "Numero OS PAI" [TextBox String → CP_ORDEM_SERVICO.NOME_DAS]
 - Operação PR0004 Associar Itens Configuração
   - anexo "Anexo" classes: Anexo — RequeridoInicial=true; PermiteMultiplosItens=true
-- Associação de subprocesso: AssociacaoId=1018; Nome=BRUNO ROBERTO OLIVEIRA PRADO; FraseAssociacao=Assinatura de Novos Contratos e Aditivos -> Solicitar reserva de DGCO
+- Associação de subprocesso: AssociacaoId=1018; Nome=NOMEDT SOBRENOMEDT SOBRENOMEDT SOBRENOMEDT; FraseAssociacao=Assinatura de Novos Contratos e Aditivos -> Solicitar reserva de DGCO
 
 ### [348477] EventoInicial "Solicitar Reserva de DGCO"
 Config: Codigo=RESERVDGCO; Configuracao={"ServicoIniciador":"<Nenhum>"}
@@ -195,7 +195,7 @@ if Formulario['JURIDICA_FISICA'].Valor == "Pessoa Física":
   - OBJETO_CONTRATACAO "Objeto da Contratação" [Memo String(1999) → CP_ORDEM_SERVICO.OBJETO_CONTRATACAO]
   - DescricaoDetalhada (nativo) "Motivo do cadastro"
   - NOME_DAS "Numero OS PAI" [TextBox String → CP_ORDEM_SERVICO.NOME_DAS]
-- Associação de subprocesso: AssociacaoId=1273; Nome=DIEGO ALVES DA SILVA; FraseAssociacao=Assinatura de Novos Contratos e Aditivos ATA -> Solicitar reserva de DGCO
+- Associação de subprocesso: AssociacaoId=1273; Nome=NOMEFO SOBRENOMEFO DA SOBRENOMEFO; FraseAssociacao=Assinatura de Novos Contratos e Aditivos ATA -> Solicitar reserva de DGCO
 
 ### [348480] LinkInicial ""
 Config: TipoMensagem=MensagemProcesso
@@ -225,7 +225,7 @@ else:
 ```
   - NOME_FORNECEDOR "Razão Social" [TextBox String → CP_ORDEM_SERVICO.NOME_FORNECEDOR]
   - DescricaoDetalhada (nativo)
-- Associação de subprocesso: AssociacaoId=964; Nome=BRUNO ROBERTO OLIVEIRA PRADO; FraseAssociacao=Cadastros Correspondente Bancário -> Solicitar Reserva de DGCO
+- Associação de subprocesso: AssociacaoId=964; Nome=NOMEDT SOBRENOMEDT SOBRENOMEDT SOBRENOMEDT; FraseAssociacao=Cadastros Correspondente Bancário -> Solicitar Reserva de DGCO
 
 ### [348481] Tarefa "Verificar Solicitação"
 Responsável: Fila CSC - Contratos (papel 688)
@@ -813,7 +813,7 @@ if Formulario['JURIDICA_FISICA'].Valor == "Pessoa Física":
 ```
 - Operação PR0004 Associar Itens Configuração
   - anexo "Anexo" classes: Anexo — RequeridoInicial=true; PermiteMultiplosItens=true
-- Associação de subprocesso: AssociacaoId=540; Nome=ADIR CORDEIRO DOS SANTOS FILHO; FraseAssociacao=Novas parcerias - Clube de Desconto Gepes -> Solicitar reserva de DGCO
+- Associação de subprocesso: AssociacaoId=540; Nome=NOMEDK SOBRENOMEDK DOS SOBRENOMEDK SOBRENOMEDK; FraseAssociacao=Novas parcerias - Clube de Desconto Gepes -> Solicitar reserva de DGCO
 
 ## Papéis usados
 ### papel 18: Cliente

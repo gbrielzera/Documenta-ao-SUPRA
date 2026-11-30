@@ -1,7 +1,7 @@
 # Fluxo: Indenização por Guarda e zelo do veículo da frota (Lote) (INDVEICULOFROTALOTE) — versão 10
 Caminho: Fluxos > Utilização de veículo locado Versão 10 Indenização por Guarda e zelo do veículo da frota (Lote)
 XML: `XMLs para teste/Utilização_de_veículo_locado_Versão_10_Indenização_por_Guarda_e_zelo_do_veículo_da_frota_(Lote).xml` | Supravizio 19.1.1 | SubProcessoId 20510 | DesenhoProcessoId 2888 | ProcessoId 405
-Órgão dono: 2000004019 - DIVISAO DE APOIO A REDE DE SERVICOS | Responsável: CARLOS ALBERTO REZENDE SOUZA NETO
+Órgão dono: 2000004019 - DIVISAO DE APOIO A REDE DE SERVICOS | Responsável: NOMERE SOBRENOMERE SOBRENOMERE SOBRENOMERE SOBRENOMERE
 Classe do subprocesso: Objetivo=Indenização por Guarda e zelo do veículo da frota (Lote); DescricaoCliente=Indenização por Guarda e zelo do veículo da frota (Lote); CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadorMacroprocesso; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Orgao; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Indenização por guarda e zelo do veículo locado (INDENIZAGUARD)
 

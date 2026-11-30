@@ -1,7 +1,7 @@
 # Fluxo: Validar eixo pedagógico e demais insumos (AVALEIXOPEDAGRES) — versão 29
 Caminho: Fluxos > Solicitações de Serviços Versão 29 Validar eixo pedagógico e demais insumos
 XML: `XMLs para teste/Solicitações_de_Serviços_Versão_29_Validar_eixo_pedagógico_e_demais_insumos.xml` | Supravizio 19.1.1 | SubProcessoId 22517 | DesenhoProcessoId 3054 | ProcessoId 29
-Órgão dono: 3000003211 - SETOR DE DESENVOLVIMENTO PROFISSIONAL E MOVIMENTACAO | Responsável: RENATA BIANGOLINO BENICIO SORANSSO
+Órgão dono: 3000003211 - SETOR DE DESENVOLVIMENTO PROFISSIONAL E MOVIMENTACAO | Responsável: NOMEXC SOBRENOMEXC SOBRENOMEXC SOBRENOMEXC
 Classe do subprocesso: CriterioChargeBack=Nenhum; RegraAutorizacao=Publico; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Encaminhar eixo pedagógico e demais insumos (EIXOPED)
 

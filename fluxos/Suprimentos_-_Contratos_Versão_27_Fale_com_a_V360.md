@@ -1,7 +1,7 @@
 # Fluxo: Fale com a V360 (FALEV360) — versão 27
 Caminho: Fluxos > Suprimentos - Contratos Versão 27 Fale com a V360
 XML: `XMLs para teste/Suprimentos_-_Contratos_Versão_27_Fale_com_a_V360.xml` | Supravizio 19.1.1 | SubProcessoId 21004 | DesenhoProcessoId 2867 | ProcessoId 151
-Órgão dono: 3000003140 - DIVISAO DE GESTAO DE CONTRATOS COM FORNECEDORES | Responsável: MONICA GUIZZARDI VAILLANT
+Órgão dono: 3000003140 - DIVISAO DE GESTAO DE CONTRATOS COM FORNECEDORES | Responsável: NOMECC SOBRENOMECC SOBRENOMECC
 Classe do subprocesso: Objetivo=Fale com a V360; DescricaoCliente=Fale com a V360; CriterioChargeBack=Nenhum; RegraAutorizacao=Publico; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Divergência entre a nota fiscal e a ordem de compra (DIVERGENCIANFOC); Divergência entre a nota fiscal e os tributos da base (DIVERGENCIANFTB); Medição não localizada (MEDLOCALIZA); Pendências no instrumento de Medição. (PENDENCIAMEDICAO); Erro na consulta de autenticidade (ERROCONAUTEN); Outros (OUTROS); Ingresso de Nota Fiscal (INGRESSONF); Compras Diretas (COMPRASDIRETASV360); Contas Concessionárias (CONTASCONCESSIONARIAS); Faturas de Aluguéis e condomínio (FATURAAC); Nota Técnica (NOTATECNICAV360); PDPEP (PDPEP); Acesso a V360 (ACESSOAV360)
 
@@ -103,7 +103,7 @@ MotivoInterrupcaoSLA: Aguardando Ação de Interveniente Interno
   - aprovador: Gestor do Cliente (Unico)
 
 ### [335018] EventoIntermediarioMensagem "Aviso Sobre Abertura de Ordem de Serviço"
-Config: ListaDestinatarios=bruno.prado@bbts.com.br; AnexarTodosDocumentos=true
+Config: ListaDestinatarios=nomejd.sobrenomejd@bbts.com.br; AnexarTodosDocumentos=true
 ModeloComunicado: Aviso de abertura de chamado
 Corpo do comunicado: Prezado(a),
 Foi aberta a ordem de serviço n°: OrdemServico.Numero referente ao serviço OrdemServico.Servico .
@@ -158,7 +158,7 @@ if Formulario["COMBOBOX1"].Valor == "Não":
   - DescricaoDetalhada (nativo) obrigatório
 
 ### [335020] EventoIntermediarioMensagem "Aviso sobre Abertura de Chamado"
-Config: ListaDestinatarios=ivanilson.dias@bbts.com.br
+Config: ListaDestinatarios=nomeye.sobrenomeye@bbts.com.br
 ModeloComunicado: Aviso de abertura de chamado
 Corpo do comunicado: Prezado(a),
 Foi aberta a ordem de serviço n°: OrdemServico.Numero referente ao serviço OrdemServico.Servico .
@@ -167,7 +167,7 @@ Atenciosamente,
 Central de Serviços
 
 ### [335021] EventoIntermediarioMensagem "Aviso Sobre Abertura de Ordem de Serviço"
-Config: ListaDestinatarios=contratos@bbts.com.br;alineladislau.silva@bbts.com.br; AnexarTodosDocumentos=true
+Config: ListaDestinatarios=contratos@bbts.com.br;nomehy.sobrenomehy@bbts.com.br; AnexarTodosDocumentos=true
 ModeloComunicado: Aviso de abertura de chamado
 Corpo do comunicado: Prezado(a),
 Foi aberta a ordem de serviço n°: OrdemServico.Numero referente ao serviço OrdemServico.Servico .

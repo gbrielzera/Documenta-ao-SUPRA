@@ -1,7 +1,7 @@
 # Fluxo: Portal de Estruturação de Negócios (PORTALNEG) — versão 31
 Caminho: Fluxos > Nova Estruturação de Negócios Versão 31 Portal de Estruturação de Negócios
 XML: `XMLs para teste/Nova_Estruturação_de_Negócios_Versão_31_Portal_de_Estruturação_de_Negócios.xml` | Supravizio 19.1.1 | SubProcessoId 20568 | DesenhoProcessoId 2893 | ProcessoId 79
-Órgão dono: 4000006015- DIRETORIA  DE NOVOS NEGOCIOS E RELACIONAMENTO | Responsável: ANDERSON FRANKLIN ROQUE DOS SANTOS
+Órgão dono: 4000006015- DIRETORIA  DE NOVOS NEGOCIOS E RELACIONAMENTO | Responsável: NOMELS SOBRENOMELS SOBRENOMELS DOS SOBRENOMELS
 Classe do subprocesso: Objetivo=Novo Portal de Estruturação de Negócios; DescricaoCliente=Portal de Estruturação de Negócios (Projeto); CriterioChargeBack=Nenhum; RegraAutorizacao=Publico; AcessoTotalAdmin=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; ObjetivoPlano=Novo Portal de Estruturação de Negócios; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Estruturação de Negócios (NOVOSNEG)
 
@@ -1424,10 +1424,10 @@ OrdemServico.Salva()
 
 ### [327935] EventoIntermediarioMensagem "Aprovação do Cenário"
 Destinatário: Seleção de aprovadores (papel 1055)
-Config: ListaDestinatarios=gustavo.lustosa@bbts.com.br
-;ananias.silva@bbts.com.br;
-erica.santos@bbts.com.br
-;gustavojose@bbts.com.br;olinto.neto@bbts.com.br
+Config: ListaDestinatarios=nomeww.sobrenomeww@bbts.com.br
+;nomeml.sobrenomeml@bbts.com.br;
+nomeku.sobrenomeku@bbts.com.br
+;nomegc.sobrenomegc@bbts.com.br;nomeuz.sobrenomeuz@bbts.com.br
 ModeloComunicado: Novos Negócios - Aprovação do Cenário
 Corpo do comunicado: Prezados,
 Após a avaliação colegiada, a decisão foi favorável para apresentar os preços do projeto OrdemServico.Assunto, conduzido pelo chamado número OrdemServico.Numero, conforme o seguinte cenário:

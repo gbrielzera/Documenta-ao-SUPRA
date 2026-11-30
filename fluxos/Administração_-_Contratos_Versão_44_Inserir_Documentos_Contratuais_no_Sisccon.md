@@ -1,7 +1,7 @@
 # Fluxo: Inserir Documentos Contratuais no Sisccon (INSERIRDOCSGESCON) — versão 44
 Caminho: Fluxos > Administração - Contratos Versão 44 Inserir Documentos Contratuais no Sisccon
 XML: `XMLs para teste/Administração_-_Contratos_Versão_44_Inserir_Documentos_Contratuais_no_Sisccon.xml` | Supravizio 19.1.1 | SubProcessoId 21681 | DesenhoProcessoId 3001 | ProcessoId 127
-Órgão dono: 3000003410 - DIVISAO DE PLANEJAMENTO E IMPORTACAO | Responsável: GRUWER IURI MACIEL NASCIMENTO
+Órgão dono: 3000003410 - DIVISAO DE PLANEJAMENTO E IMPORTACAO | Responsável: NOMEPG SOBRENOMEPG SOBRENOMEPG SOBRENOMEPG
 Classe do subprocesso: Objetivo=Inserir Documentos Contratuais no Sisccon; DescricaoCliente=Inserir Documentos Contratuais no Sisccon; CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadorMacroprocesso; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Inserir Contrato de Comodato no Sisccon (INSERIRCOMODATO); Inserir Termo de Confidencialidade no Sisccon (INSERIRCONFIDENCIALIDADE); Inserir Contrato de Convênio no Sisccon (INSERIRCONVENIO); Inserir Participação em Contrato com Fornecedor BB no Sisccon (INSERIRPARTICIPACAOBB); Inserir Termo de Doação no Sisccon (INSERIRDOACAO); Inserir Contrato com Fornecedores no Sisccon (INSERIRCONTRATO); Inserir Aditivo no Sisccon (INSERIRADITIVO); Inserir Ata de Registro de Preço no Sisccon (INSERIRATA); Inserir Apostilamento no Sisccon (INSERIRAPOSTILAMENTO); Inserir Contrato de Parceria no Sisccon (INSERIRPARCERIA); Inserir Acordo de Cooperação Técnica no Sisccon (INSERIRCOOPERACAO); Inserir Termo de Concessão de Uso no Sisccon (INSERIRCONCESSAO); Inserir Aditivo/Contrato de Correspondente Bancário no Sisccon (INSERIRCOBAN)
 
@@ -513,7 +513,7 @@ if FormularioRegistro["BBTS"].Valor == "BB TECNOLOGIA E SERVIÇOS S.A":
   - NOME_NOME "Nome do Fornecedor" [TextBox String(100) → CPE_PESSOAS.NOME_NOME] obrigatório
 - Operação PR0004 Associar Itens Configuração: Nome=ANEXOS_GESCON
   - anexo "Instrumento Contratual Assinado" classes: Instrumento Contratual Assinado — RequeridoInicial=true; IncluirPaginaAssinatura=true
-- Associação de subprocesso: AssociacaoId=965; Nome=BRUNO ROBERTO OLIVEIRA PRADO; FraseAssociacao=Cadastros Correspondente Bancário -> Inserir Documentos Contratuais no Gescon
+- Associação de subprocesso: AssociacaoId=965; Nome=NOMEDT SOBRENOMEDT SOBRENOMEDT SOBRENOMEDT; FraseAssociacao=Cadastros Correspondente Bancário -> Inserir Documentos Contratuais no Gescon
 
 ### [344451] Tarefa "Verificar Solicitação
 "

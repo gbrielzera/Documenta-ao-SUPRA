@@ -1,7 +1,7 @@
 # Fluxo: Recebimento de EPI (RECEBIMENTOEPI) — versão 12
 Caminho: Fluxos > Serviços Assistência Técnica Versão 12 Recebimento de EPI
 XML: `XMLs para teste/Serviços_Assistência_Técnica_Versão_12_Recebimento_de_EPI.xml` | Supravizio 19.1.1 | SubProcessoId 21071 | DesenhoProcessoId 2947 | ProcessoId 31
-Órgão dono: 2000004019 - DIVISAO DE APOIO A REDE DE SERVICOS | Responsável: GEORGE DOS SANTOS SILVA
+Órgão dono: 2000004019 - DIVISAO DE APOIO A REDE DE SERVICOS | Responsável: NOMEMR DOS SOBRENOMEMR SOBRENOMEMR
 Classe do subprocesso: Objetivo=Recebimento de Equipamentos de Proteção; DescricaoCliente=Recebimento de Equipamentos de Proteção (EP); CriterioChargeBack=Nenhum; RegraAutorizacao=Publico; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; ObjetivoPlano=Recebimento de EPI; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Recebimento de EPI (RECEBIMENTOEPI); Recebimento de EPC (RECEBIMENTOEPC)
 

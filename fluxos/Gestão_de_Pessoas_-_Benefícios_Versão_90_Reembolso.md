@@ -1,7 +1,7 @@
 # Fluxo: Reembolso (CSCREEMBOLSO) — versão 90
 Caminho: Fluxos > Gestão de Pessoas - Benefícios Versão 90 Reembolso
 XML: `XMLs para teste/Gestão_de_Pessoas_-_Benefícios_Versão_90_Reembolso.xml` | Supravizio 19.1.1 | SubProcessoId 22565 | DesenhoProcessoId 3055 | ProcessoId 105
-Órgão dono: 3000003210 - DIVISAO DE BENEFICIOS E MOVIMENTACOES DE PESSOAL | Responsável: PALOMA SABINE AMADO ROSA VARGAS
+Órgão dono: 3000003210 - DIVISAO DE BENEFICIOS E MOVIMENTACOES DE PESSOAL | Responsável: NOMEIL SOBRENOMEIL SOBRENOMEIL SOBRENOMEIL SOBRENOMEIL
 Classe do subprocesso: Objetivo=Reembolso; DescricaoCliente=Reembolso; CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadorMacroprocesso; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; ObjetivoPlano=Reembolso; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Reembolso Auxílio PCD Terapias - Consultas Avulsas (Particulares) (RPCDCONSULTAS); Reembolso Auxílio PCD Terapias - Planos de Saúde (Modalidade Reembolso BBTS)  (RPCDTERAPIAS); Creche ou Auxílio Babá (CRECHECOLABORADOR); Pré-escola ou Auxílio Babá (13 até 83 meses) (PREESCOLACOLABORADOR); Auxílio para Filho com Deficiência (ESCOLA); Auxílio Odontológico (AUXODONTOLOGICO); Medicamento (MEDICAMENTOCOLABORADOR); Ótico (OTICOCOLABORADOR)
 
@@ -3704,7 +3704,7 @@ Atores.Adiciona(OrdemServico.Cliente, "Pessoa informada como Cliente na Ordem de
 ### papel 461: Fila CSC - Pendente de Aprovação
 Tipo=RelacaoPessoas | pessoas: Fila CSC - Pendente de Aprovação
 ### papel 941: Cesec-PEAD Marina
-Tipo=RelacaoPessoas | pessoas: MARINA DE MELO RIBEIRO MATSUI
+Tipo=RelacaoPessoas | pessoas: NOMETS DE SOBRENOMETS SOBRENOMETS SOBRENOMETS
 ### papel 1310: Gerente Cesec PES
 Tipo=RelacaoOrgaos
 ### papel 36: Responsável atual

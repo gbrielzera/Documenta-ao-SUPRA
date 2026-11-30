@@ -85,9 +85,9 @@ from Venki.Supravizio.Processo.Custom import Ator
 Atores.Adiciona(OrdemServico.Cliente, "Pessoa informada como Cliente na Ordem de Serviço")
 ```
 ### papel 1425: Equipe Técnica
-Tipo=RelacaoPessoas | pessoas: HILTON SANTIAGO LORCA, DANUZIO FERREIRA TENORIO
+Tipo=RelacaoPessoas | pessoas: NOMEVG SOBRENOMEVG SOBRENOMEVG, NOMEKX SOBRENOMEKX SOBRENOMEKX
 ### papel 1426: Aprovação Final BIT
-Tipo=RelacaoPessoas | pessoas: ELIANE MACHAJEVSKI
+Tipo=RelacaoPessoas | pessoas: NOMEBA SOBRENOMEBA
 
 ## Campos customizados usados (definição global)
 

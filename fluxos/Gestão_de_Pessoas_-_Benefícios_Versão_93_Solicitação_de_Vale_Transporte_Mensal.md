@@ -1,7 +1,7 @@
 # Fluxo: Solicitação de Vale Transporte Mensal (SOLVALETRANSPDIA) — versão 93
 Caminho: Fluxos > Gestão de Pessoas - Benefícios Versão 93 Solicitação de Vale Transporte Mensal
 XML: `XMLs para teste/Gestão_de_Pessoas_-_Benefícios_Versão_93_Solicitação_de_Vale_Transporte_Mensal.xml` | Supravizio 19.1.1 | SubProcessoId 23440 | DesenhoProcessoId 3125 | ProcessoId 105
-Órgão dono: 3000003210 - DIVISAO DE BENEFICIOS E MOVIMENTACOES DE PESSOAL | Responsável: PALOMA SABINE AMADO ROSA VARGAS
+Órgão dono: 3000003210 - DIVISAO DE BENEFICIOS E MOVIMENTACOES DE PESSOAL | Responsável: NOMEIL SOBRENOMEIL SOBRENOMEIL SOBRENOMEIL SOBRENOMEIL
 Classe do subprocesso: Objetivo=Fluxo para os gestores informarem os funcionários e quantidade de vale transporte.
 Será aceito no máximo 44 vales por mês; DescricaoCliente=Solicitação de Vale Transporte Mensal; CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadorMacroprocesso; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; ObjetivoPlano=Fluxo para os gestores informarem os funcionários e quantidade de vale transporte.Será aceito no máximo 44 vales por mês; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Solicitação de Vale Transporte Mensal (SOLVTMENSAL)

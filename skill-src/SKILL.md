@@ -83,6 +83,9 @@ em `references/catalogo/` ou `buscar` com o nome.
 - O usuário normalmente não consegue testar na hora: diga o que ficou sem teste.
 
 ## Dados sensíveis
+Nomes de pessoas e e-mails pessoais foram trocados por fictícios **no mesmo formato** (`NOMEXX SOBRENOMEXX DE SOBRENOMEXX`
+em maiúsculas como no banco; `nomexx.sobrenomexx@bbts.com.br`). Servem só para mostrar o formato: nunca os use como valor
+real; peça o nome ao usuário ou busque por consulta.
 Credenciais aparecem como `***MASCARADO***`; nunca peça nem reconstitua os valores reais. `CAD_FUNCIONARIO_V` tem CPF, salário,
 endereço e outros dados pessoais: em scripts, selecione só o que o campo precisa; não cole resultados com pessoas reais. O usuário
 tem apenas `SELECT` nos bancos de homologação e produção: consultas que você sugerir para ele rodar devem ser só de leitura.

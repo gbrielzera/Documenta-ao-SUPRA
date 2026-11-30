@@ -1,7 +1,7 @@
 # Fluxo: Cadastro de Equipamento e Usuário TOA (CADEQUIPAMENTOTOA) — versão 2
 Caminho: Fluxos > Rede de Atendimento Versão 2 Cadastro de Equipamento e Usuário TOA
 XML: `XMLs para teste/Rede_de_Atendimento_Versão_2_Cadastro_de_Equipamento_e_Usuário_TOA.xml` | Supravizio 19.1.1 | SubProcessoId 7856 | DesenhoProcessoId 1163 | ProcessoId 123
-Órgão dono: 3000009431 - SETOR DE SUPERVISAO DOS SERVICOS COMPARTILHADOS | Responsável: SERGIO MARTINS DA SILVA
+Órgão dono: 3000009431 - SETOR DE SUPERVISAO DOS SERVICOS COMPARTILHADOS | Responsável: NOMELE SOBRENOMELE DA SOBRENOMELE
 Classe do subprocesso: Objetivo=Atendimento as solicitações de alteração de cadastro de equipamento e cadastro do usuários do TOA; DescricaoCliente=Cadastro de Equipamento e Usuário TOA; CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadorMacroprocesso; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; ObjetivoPlano=Atendimento as solicitações de alteração de cadastro de equipamento e cadastro do usuários do TOA; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Cadastro de Equipamento (CADEQUIPAMENTO); Cadastro de Usuário TOA (CADUSUARIOTOA)
 

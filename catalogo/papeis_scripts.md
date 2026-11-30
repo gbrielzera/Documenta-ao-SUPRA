@@ -272,13 +272,13 @@ Atores.Adiciona(aprovador, "Alçada de Aprovação do Favorecido Conforme NI006v
 ## Analista de Suporte inicial
 ```python
 if (OrdemServico.GetCustom("SISTEMA_OPERACIONAL") == "Windows"):
-   pessoa = Pessoa.Carrega("Nome","<NOME>")
+   pessoa = Pessoa.Carrega("Nome","NOMEWR SOBRENOMEWR DA SOBRENOMEWR")
    Atores.Adiciona(pessoa)
 if (OrdemServico.GetCustom("SISTEMA_OPERACIONAL") == "Linux"):
-  pessoa = Pessoa.Carrega("Nome","<NOME>")
+  pessoa = Pessoa.Carrega("Nome","NOMEIL SOBRENOMEIL SOBRENOMEIL SOBRENOMEIL")
   Atores.Adiciona(pessoa)
 if (OrdemServico.GetCustom("SISTEMA_OPERACIONAL") == "Solaris"):
-  pessoa = Pessoa.Carrega("Nome","<NOME>")
+  pessoa = Pessoa.Carrega("Nome","NOMEIW SOBRENOMEIW SOBRENOMEIW SOBRENOMEIW")
   Atores.Adiciona(pessoa)
 ```
 
@@ -452,7 +452,7 @@ favorecido = Pessoa.Carrega(Convert.ToInt32(OrdemServico.GetCustom("FAVORECIDO_D
 cargoFavorecido = favorecido["CARGO_FUNCIONAL"]
 orgaoFavorecido = favorecido.Orgao.Sigla
 gestorPosicao = ""
-if (cargoFavorecido == "PRESIDENTE" or cargoFavorecido == "DIRETOR" or cargoFavorecido == "ASSESSOR EXECUTIVO PRESIDENCIA" or cargoFavorecido == "<NOME>" or cargoFavorecido == "CONSELHEIRO DE ADMINISTRACAO" or cargoFavorecido == "CONSELHEIRO FISCAL") or (cargoFavorecido == "GERENTE EXECUTIVO" and orgaoFavorecido == "3000009200" or orgaoFavorecido == "3000001330" or orgaoFavorecido == "3000009400" or orgaoFavorecido == "3000004052") or (cargoFavorecido == "GERENTE DE PROJETOS I" and orgaoFavorecido == "3000004051" or orgaoFavorecido == "3000004055"):
+if (cargoFavorecido == "PRESIDENTE" or cargoFavorecido == "DIRETOR" or cargoFavorecido == "ASSESSOR EXECUTIVO PRESIDENCIA" or cargoFavorecido == "MEMBRO COMITE DE AUDITORIA" or cargoFavorecido == "CONSELHEIRO DE ADMINISTRACAO" or cargoFavorecido == "CONSELHEIRO FISCAL") or (cargoFavorecido == "GERENTE EXECUTIVO" and orgaoFavorecido == "3000009200" or orgaoFavorecido == "3000001330" or orgaoFavorecido == "3000009400" or orgaoFavorecido == "3000004052") or (cargoFavorecido == "GERENTE DE PROJETOS I" and orgaoFavorecido == "3000004051" or orgaoFavorecido == "3000004055"):
     uor = Orgao.Carrega("Sigla", "3000009430")
     gestor = uor.Gestor
     aprovador = gestor
@@ -668,11 +668,11 @@ else:
 
 ## Controle de Licença
 ```python
-pessoa = Pessoa.Carrega("Nome","<NOME>")
+pessoa = Pessoa.Carrega("Nome","NOMEZR SOBRENOMEZR SOBRENOMEZR SOBRENOMEZR")
 Atores.Adiciona(pessoa)
-pessoa = Pessoa.Carrega("Nome","<NOME>")
+pessoa = Pessoa.Carrega("Nome","NOMELE DE SOBRENOMELE SOBRENOMELE")
 Atores.Adiciona(pessoa)
-pessoa = Pessoa.Carrega("Nome","<NOME>")
+pessoa = Pessoa.Carrega("Nome","NOMEAQ DOS SOBRENOMEAQ SOBRENOMEAQ")
 Atores.Adiciona(pessoa)
 ```
 
@@ -1113,8 +1113,8 @@ else:
 
 ## Favorecido Time Dev Gesap
 ```python
-if OrdemServico.GetCustom("<NOME>"):
-    favorecidoCobra = Pessoa.Carrega(Convert.ToInt32(OrdemServico.GetCustom("<NOME>")))
+if OrdemServico.GetCustom("TIME DEV GESAP"):
+    favorecidoCobra = Pessoa.Carrega(Convert.ToInt32(OrdemServico.GetCustom("TIME DEV GESAP")))
     if favorecidoCobra != None:
         Atores.Adiciona(favorecidoCobra, "Favorecido")
 else:
@@ -3016,7 +3016,7 @@ if idPessoa != None:
 
 ## Pagamento IUVP
 ```python
-pessoas = DB.ExecuteDataTable("Select PESSOA.ID_PESSOA AS PESSOAS From PESSOA Where PESSOA.NOME In ('<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>', '<NOME>') AND PESSOA.ATIVO = 'Sim'")
+pessoas = DB.ExecuteDataTable("Select PESSOA.ID_PESSOA AS PESSOAS From PESSOA Where PESSOA.NOME In ('NOMEMN SOBRENOMEMN SOBRENOMEMN', 'NOMEJI SOBRENOMEJI SOBRENOMEJI', 'NOMEBU DA SOBRENOMEBU SOBRENOMEBU', 'MELISSA SANTANA VIEIRA', 'NOMEXA SOBRENOMEXA SOBRENOMEXA DOS SOBRENOMEXA', 'NOMEOR SOBRENOMEOR DOS SOBRENOMEOR SOBRENOMEOR', 'NOMEQQ SOBRENOMEQQ', 'NOMEKI SOBRENOMEKI SOBRENOMEKI', 'NOMEWR SOBRENOMEWR SOBRENOMEWR SOBRENOMEWR', 'NOMEYY SOBRENOMEYY SOBRENOMEYY', 'NOMEYP SOBRENOMEYP SOBRENOMEYP', 'JURANDIR PAULO HALABURA', 'NOMEMV SOBRENOMEMV DA SOBRENOMEMV SOBRENOMEMV', 'TAMIRES VICENTE MATEUS SANT ANA', 'NOMEXE SOBRENOMEXE SOBRENOMEXE SOBRENOMEXE', 'NOMECW SOBRENOMECW DE SOBRENOMECW SOBRENOMECW SOBRENOMECW', 'NOMEBD SOBRENOMEBD SOBRENOMEBD SOBRENOMEBD', 'NOMECU SOBRENOMECU SOBRENOMECU DE SOBRENOMECU', 'NOMEUH SOBRENOMEUH SOBRENOMEUH SOBRENOMEUH', 'NOMENE SOBRENOMENE SOBRENOMENE SOBRENOMENE', 'NOMEIV SOBRENOMEIV SOBRENOMEIV', 'NOMEQK SOBRENOMEQK SOBRENOMEQK SOBRENOMEQK', 'NOMEKW SOBRENOMEKW DE SOBRENOMEKW', 'LUCEMIR BOTELHO MALCHER JUNIOR', 'NOMEIQ SOBRENOMEIQ DE SOBRENOMEIQ SOBRENOMEIQ', 'MARCUS VINICIUS FOVALI MARSULO', 'NOMEER DA SOBRENOMEER DE SOBRENOMEER', 'NOMETJ SOBRENOMETJ SOBRENOMETJ SOBRENOMETJ', 'NOMEPM SOBRENOMEPM DE SOBRENOMEPM SOBRENOMEPM', 'NOMELC SOBRENOMELC DE SOBRENOMELC', 'NOMERS SOBRENOMERS SOBRENOMERS', 'NOMEBX SOBRENOMEBX SOBRENOMEBX', 'NOMEVQ SOBRENOMEVQ DE SOBRENOMEVQ', 'NOMEFG DE SOBRENOMEFG E SOBRENOMEFG', 'NOMEPE DE SOBRENOMEPE SOBRENOMEPE', 'NOMEGS DE SOBRENOMEGS SOBRENOMEGS', 'NOMEXR SOBRENOMEXR SOBRENOMEXR', 'NOMEYY SOBRENOMEYY SOBRENOMEYY', 'NOMEEC SOBRENOMEEC SOBRENOMEEC', 'NOMERE SOBRENOMERE SOBRENOMERE SOBRENOMERE SOBRENOMERE', 'NOMEQE SOBRENOMEQE DOS SOBRENOMEQE', 'VALMIR DAMBROS', 'IVANILSON AURELIO AMORIM DIAS', 'NOMENU SOBRENOMENU SOBRENOMENU', 'JANDERSON BALOTIN', 'NOMERP SOBRENOMERP SOBRENOMERP DA SOBRENOMERP', 'NOMEGH SOBRENOMEGH SOBRENOMEGH SOBRENOMEGH', 'NOMEGC SOBRENOMEGC SOBRENOMEGC SOBRENOMEGC', 'TATHIANA SCHMELZER SOARES', 'NOMEII DA SOBRENOMEII SOBRENOMEII', 'NOMEBM SOBRENOMEBM SOBRENOMEBM', 'WALKIRIA ANTONELO', 'VAGNER LUIS MACHADO SOARES') AND PESSOA.ATIVO = 'Sim'")
 for i in pessoas.Rows:
     pessoa = Pessoa.Carrega(i["PESSOAS"])
     Atores.Adiciona(pessoa)
@@ -3027,7 +3027,7 @@ for i in pessoas.Rows:
 ator = DB.ExecuteScalar(
     (
         "SELECT O.ID_GESTOR "
-        "<NOME> "
+        "FROM ORGAO O "
         "WHERE TRIM(O.SIGLA) = '3000003810' "
         "AND O.ATIVO = 'Sim' "
         "AND O.ID_GESTOR IS NOT NULL "
@@ -3100,7 +3100,7 @@ favorecido = Pessoa.Carrega(Convert.ToInt32(OrdemServico.GetCustom("FAVORECIDO_D
 cargoFavorecido = favorecido["CARGO_FUNCIONAL"]
 orgaoFavorecido = favorecido.Orgao.Sigla
 gestorPosicao = ""
-if (cargoFavorecido == "PRESIDENTE" or cargoFavorecido == "DIRETOR" or cargoFavorecido == "ASSESSOR EXECUTIVO PRESIDENCIA" or cargoFavorecido == "<NOME>" or cargoFavorecido == "CONSELHEIRO DE ADMINISTRACAO" or cargoFavorecido == "CONSELHEIRO FISCAL") or (cargoFavorecido == "GERENTE EXECUTIVO" and orgaoFavorecido == "3000009200" or orgaoFavorecido == "3000001330" or orgaoFavorecido == "3000009400" or orgaoFavorecido == "3000004052") or (cargoFavorecido == "GERENTE DE PROJETOS I" and orgaoFavorecido == "3000004051" or orgaoFavorecido == "3000004055"):
+if (cargoFavorecido == "PRESIDENTE" or cargoFavorecido == "DIRETOR" or cargoFavorecido == "ASSESSOR EXECUTIVO PRESIDENCIA" or cargoFavorecido == "MEMBRO COMITE DE AUDITORIA" or cargoFavorecido == "CONSELHEIRO DE ADMINISTRACAO" or cargoFavorecido == "CONSELHEIRO FISCAL") or (cargoFavorecido == "GERENTE EXECUTIVO" and orgaoFavorecido == "3000009200" or orgaoFavorecido == "3000001330" or orgaoFavorecido == "3000009400" or orgaoFavorecido == "3000004052") or (cargoFavorecido == "GERENTE DE PROJETOS I" and orgaoFavorecido == "3000004051" or orgaoFavorecido == "3000004055"):
     uor = Orgao.Carrega("Sigla", "3000009430")
     gestor = uor.Gestor
     aprovador = gestor
@@ -3188,7 +3188,7 @@ if OrdemServico.GetCustom("RESPONSAVEL_PROCESSO"):
 
 ## Responsavel Sistema Corporativo Selecionado
 ```python
-if (OrdemServico.GetCustom("<NOME>") == True):
+if (OrdemServico.GetCustom("SENHA GESTOR") == True):
     s = OrdemServico.GetCustom("GESTORES")
     s = Convert.ToString(s[s.find("- ")+2:len(s)])
     Utils.LogInformation("Papel - Responsavel Sistema Corporativo Selecionado",s)
@@ -3200,7 +3200,7 @@ if (OrdemServico.GetCustom("<NOME>") == True):
                 Atores.Adiciona(substituto, "Substituto do Gestor Selecionado")
             else:
                 Atores.Adiciona(gestor, "Gestor Selecionado")
-if (OrdemServico.GetCustom("<NOME>") == True):
+if (OrdemServico.GetCustom("SENHA COLABORADOR") == True):
     Atores.Adiciona(OrdemServico.Favorecido, "Cliente")
 ```
 

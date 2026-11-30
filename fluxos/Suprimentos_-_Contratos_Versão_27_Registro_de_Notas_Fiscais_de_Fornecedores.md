@@ -1,7 +1,7 @@
 # Fluxo: Registro de Notas Fiscais de Fornecedores (RECEBIMENTONF1) — versão 27
 Caminho: Fluxos > Suprimentos - Contratos Versão 27 Registro de Notas Fiscais de Fornecedores
 XML: `XMLs para teste/Suprimentos_-_Contratos_Versão_27_Registro_de_Notas_Fiscais_de_Fornecedores.xml` | Supravizio 19.1.1 | SubProcessoId 22009 | DesenhoProcessoId 2867 | ProcessoId 151
-Órgão dono: 3000003341 - CENTRO DE SERVICOS COMPARTILHADOS DE CONTRATOS | Responsável: ALINE RODRIGUES DE ABREU
+Órgão dono: 3000003341 - CENTRO DE SERVICOS COMPARTILHADOS DE CONTRATOS | Responsável: NOMEOI SOBRENOMEOI DE SOBRENOMEOI
 Classe do subprocesso: Objetivo=Recebimento de Notas Fiscais de Fornecedores; DescricaoCliente=Registro de Notas Fiscais de Fornecedores; CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadoresGrupo; AcessoTotalAdmin=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; ObjetivoPlano=Atestar Nota Fiscal de Serviço.; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Registro de Despesas e Ressarcimentos (REGDESPERESSARC); Registro de Pagamento Autorizado por Nota Técnica (PAGMENTOSREVENDA); Registro de Nota Fiscal com DGCO - Mercadoria (REGNFCDGCOMERSERSMO); Registro de Nota Fiscal com DGCO - Serviços (REGNFCDGCOSERCMO); Registro de Nota Fiscal com DGCO - SGPS (REGNFDGCOSGPS); Registro de Nota Fiscal sem DGCO (Compras Diretas) (PAGFORNECSEMDGCO)
 
@@ -299,7 +299,7 @@ if Formulario['SIM_NAO1'].Valor != "Sim":
   - anexo "" classes: FGTS — RequeridoInicial=true; PermiteMultiplosItens=true
   - anexo "" classes: Benefícios — RequeridoInicial=true; PermiteMultiplosItens=true
   - anexo "" classes: Folha Empregados — RequeridoInicial=true; PermiteMultiplosItens=true
-- Associação de subprocesso: AssociacaoId=666; Nome=BRUNO ROBERTO OLIVEIRA PRADO; FraseAssociacao=Pré Validação de Faturamento - SGPS -> Registro de Notas Fiscais de Fornecedores
+- Associação de subprocesso: AssociacaoId=666; Nome=NOMEDT SOBRENOMEDT SOBRENOMEDT SOBRENOMEDT; FraseAssociacao=Pré Validação de Faturamento - SGPS -> Registro de Notas Fiscais de Fornecedores
 
 ### [352429] FimCancelamento "Cancelado"
 
@@ -358,7 +358,7 @@ Config: TipoMensagem=MensagemProcesso
   - anexo "Nota Fiscal do Adiantamento" classes: Modelo — RequeridoInicial=true
 - Operação PR0004 Associar Itens Configuração
   - anexo "Análise Fisco-Tributária" classes: Análise Fisco-Tributária — RequeridoInicial=true
-- Associação de subprocesso: AssociacaoId=1180; Nome=ALINE RODRIGUES DE ABREU; FraseAssociacao=PDPEP -> Registro de Nota Fiscal de Fornecedores
+- Associação de subprocesso: AssociacaoId=1180; Nome=NOMEOI SOBRENOMEOI DE SOBRENOMEOI; FraseAssociacao=PDPEP -> Registro de Nota Fiscal de Fornecedores
 
 ### [350204] EventoIntermediarioMensagem "Aviso de cancelamento"
 Destinatário: Cliente (papel 18)
@@ -892,7 +892,7 @@ MotivoInterrupcaoSLA: Aguardando Ação de Interveniente Interno
 
 ### [350189] EventoIntermediarioMensagem "Chamado atendido com sucesso"
 Destinatário: Cliente (papel 18)
-Config: ListaDestinatarios=fiscalizacaoadministrativa@bbts.com.br;flavia.souza@bbts.com.br;bruno.prado@bbts.com.br;contasapagar@bbts.com.br
+Config: ListaDestinatarios=fiscalizacaoadministrativa@bbts.com.br;nomeoo.sobrenomeoo@bbts.com.br;nomejd.sobrenomejd@bbts.com.br;contasapagar@bbts.com.br
 ModeloComunicado: Chamado atendido com sucesso
 Corpo do comunicado: Prezado,
 A Ordem de Serviço nº OrdemServico.Numero sobre o Assunto: OrdemServico.Assunto foi atendido com sucesso!

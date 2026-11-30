@@ -1,7 +1,7 @@
 # Fluxo: Anonimização de Dados Pessoais (ANONIMIZACAO) — versão 49
 Caminho: Fluxos > Administração - Contratos Versão 49 Anonimização de Dados Pessoais
 XML: `XMLs para teste/Administração_-_Contratos_Versão_49_Anonimização_de_Dados_Pessoais.xml` | Supravizio 19.1.1 | SubProcessoId 23675 | DesenhoProcessoId 3113 | ProcessoId 127
-Órgão dono: 3000003410 - DIVISAO DE PLANEJAMENTO E IMPORTACAO | Responsável: SIMONE CHAVES DE PAULA LEITE
+Órgão dono: 3000003410 - DIVISAO DE PLANEJAMENTO E IMPORTACAO | Responsável: NOMEJU SOBRENOMEJU DE SOBRENOMEJU SOBRENOMEJU
 Classe do subprocesso: Objetivo=Anonimização de Dados Pessoais; DescricaoCliente=Anonimização de Dados Pessoais - Publicação site BBTS; CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadoresGrupo; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Serviço de Anonimização de Dados Pessoais (SRVANONIMIZACAODDPSSAIS)
 
@@ -106,7 +106,7 @@ from Venki.Supravizio.Processo.Custom import Ator
 Atores.Adiciona(OrdemServico.Responsavel, "Pessoa identificada como responsável na Ordem de Serviço")
 ```
 ### papel 1015: Analista Disec
-Tipo=RelacaoPessoas | pessoas: WANESSA PINHEIRO DE OLIVEIRA FERNANDES, ALINE RODRIGUES DE ABREU, PHABRIENNY CRISTINE DE SOUZA
+Tipo=RelacaoPessoas | pessoas: NOMEJT SOBRENOMEJT DE SOBRENOMEJT SOBRENOMEJT, NOMEOI SOBRENOMEOI DE SOBRENOMEOI, NOMELF SOBRENOMELF DE SOBRENOMELF
 ### papel 688: Fila CSC - Contratos
 Tipo=RelacaoPessoas | pessoas: Fila CSC - Contratos
 ### papel 716: Gerente da Dicof

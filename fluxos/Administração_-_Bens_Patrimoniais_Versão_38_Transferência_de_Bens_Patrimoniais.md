@@ -1,7 +1,7 @@
 # Fluxo: Transferência de Bens Patrimoniais (TRANSBENSPATRIMONIAIS) — versão 38
 Caminho: Fluxos > Administração - Bens Patrimoniais Versão 38 Transferência de Bens Patrimoniais
 XML: `XMLs para teste/Administração_-_Bens_Patrimoniais_Versão_38_Transferência_de_Bens_Patrimoniais.xml` | Supravizio 19.1.1 | SubProcessoId 22356 | DesenhoProcessoId 3043 | ProcessoId 93
-Órgão dono: 3000003150 - DIVISAO DE ENGENHARIA E GESTAO DE ESTABELECIMENTOS | Responsável: DAIANY NEVES ROSA
+Órgão dono: 3000003150 - DIVISAO DE ENGENHARIA E GESTAO DE ESTABELECIMENTOS | Responsável: NOMEAB SOBRENOMEAB SOBRENOMEAB
 Classe do subprocesso: Objetivo=Transferência de Bens Patrimoniais; DescricaoCliente=Transferência de Bens Patrimoniais; CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadorMacroprocesso; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; ObjetivoPlano=Transferência de Bens Patrimoniais; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Transferência de Bens Patrimoniais Entre Diferentes UORs (TRANSBENSPATRIMONIAIS); Transferência de Bens Patrimoniais Entre Empregados da Mesma UOR (TRANSFBENFUNCMSMUOR)
 

@@ -1,7 +1,7 @@
 # Fluxo: Faturamento de Clientes - Emissão de Notas Fiscais (GESAP) (FATCLIEMISNF) — versão 21
 Caminho: Fluxos > Financeiro - Faturamento de Clientes Versão 21 Faturamento de Clientes - Emissão de Notas Fiscais GESAP
 XML: `XMLs para teste/Financeiro_-_Faturamento_de_Clientes_Versão_21_Faturamento_de_Clientes_-_Emissão_de_Notas_Fiscais_GESAP.xml` | Supravizio 19.1.1 | SubProcessoId 23293 | DesenhoProcessoId 3025 | ProcessoId 157
-Órgão dono: 3000009360 - DIVISAO DE TRIBUTOS | Responsável: JOSE PEREIRA DE SA JUNIOR
+Órgão dono: 3000009360 - DIVISAO DE TRIBUTOS | Responsável: NOMEIX SOBRENOMEIX DE SOBRENOMEIX SOBRENOMEIX
 Classe do subprocesso: Objetivo=Faturamento de Clientes - Emissão de Notas Fiscais (GESAP); DescricaoCliente=Faturamento de Clientes - Emissão de Notas Fiscais (GESAP); CriterioChargeBack=Nenhum; RegraAutorizacao=Publico; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Emissão de Nota Fiscal - Clientes (EMISSAONFCLIENTE)
 
@@ -841,7 +841,7 @@ if Formulario["SIM_NAO1"].Valor != 'Sim':
 
 ### [371623] EventoIntermediarioMensagem "Comunicado de Abertura - Faturamento"
 Destinatário: Cliente (papel 18)
-Config: ListaDestinatarios=contratos.clientes@bbts.com.br; difin@bbts.com.br;priscilla.santos@bbts.com.br;edna.brito@bbts.com.br;charles.carvalho@bbts.com.br
+Config: ListaDestinatarios=contratos.clientes@bbts.com.br; difin@bbts.com.br;nomeqb.sobrenomeqb@bbts.com.br;nomeyl.sobrenomeyl@bbts.com.br;nomeos.sobrenomeos@bbts.com.br
 ModeloComunicado: Faturamento - Abertura
 Corpo do comunicado: Prezado(a) OrdemServico.Cliente ,
 Comunicamos sobre o andamento do processo de faturamento abaixo:
@@ -995,7 +995,7 @@ from Venki.Supravizio.Processo.Custom import Ator
 Atores.Adiciona(OrdemServico.Cliente, "Pessoa informada como Cliente na Ordem de Serviço")
 ```
 ### papel 1321: Cesec Faturamento Gyn
-Tipo=RelacaoPessoas | pessoas: CHARLES HENRIQUE DE CARVALHO, EDNA RODRIGUES BRITO GONTIJO, JACILENE ROCHA DE SOUZA
+Tipo=RelacaoPessoas | pessoas: NOMEMC SOBRENOMEMC DE SOBRENOMEMC, NOMEYO SOBRENOMEYO SOBRENOMEYO SOBRENOMEYO, NOMEPC SOBRENOMEPC DE SOBRENOMEPC
 ### papel 36: Responsável atual
 Tipo=PessoaOrdemServico; NomeCampoOcorrencia=Nativo.OrdemServico.Responsável
 **ScriptSelecaoAtores**

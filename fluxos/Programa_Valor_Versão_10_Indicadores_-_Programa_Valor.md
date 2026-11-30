@@ -1,7 +1,7 @@
 # Fluxo: Indicadores - Programa Valor (INDICPV) — versão 10
 Caminho: Fluxos > Programa Valor Versão 10 Indicadores - Programa Valor
 XML: `XMLs para teste/Programa_Valor_Versão_10_Indicadores_-_Programa_Valor.xml` | Supravizio 19.1.1 | SubProcessoId 19398 | DesenhoProcessoId 2765 | ProcessoId 695
-Órgão dono: 3000004051 - PROJETO SAIET | Responsável: DAIANY NEVES ROSA
+Órgão dono: 3000004051 - PROJETO SAIET | Responsável: NOMEAB SOBRENOMEAB SOBRENOMEAB
 Classe do subprocesso: CriterioChargeBack=Nenhum; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PermiteVisualizacaoGestorSubNiveis=true; RegraAutorizacao=VisivelSolucionadorMacroprocesso; PublicarApontamentosAA=Nunca
 Serviços: Indicadores - Programa Valor (INDICAPV)
 
@@ -178,7 +178,7 @@ Config: Codigo=APROV
 
 ### [310405] EventoIntermediarioMensagem "Abertura de Chamado - Comitê"
 Destinatário: Gerente de Centro Comitê (papel 1307)
-Config: ListaDestinatarios=richard.pistori@bbts.com.br; omar.barham@bbts.com.br; EnviaMensagemIndividual=true; EmailRemetente=omar.barham@bbts.com.br
+Config: ListaDestinatarios=nomegy.sobrenomegy@bbts.com.br; nomepe.sobrenomepe@bbts.com.br; EnviaMensagemIndividual=true; EmailRemetente=nomepe.sobrenomepe@bbts.com.br
 ModeloComunicado: Aviso de abertura de chamado - 1
 Corpo do comunicado: Prezado(a),
 Foi aberta a ordem de serviço n°: OrdemServico.Numero referente ao serviço OrdemServico.Servico .

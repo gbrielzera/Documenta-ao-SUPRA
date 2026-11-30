@@ -1,7 +1,7 @@
 # Fluxo: Avaliação Período Experiência - GDP (GDPEXPERIENCIA) — versão 8
 Caminho: Fluxos > Gestão de Pessoas - Concurso Versão 8 Avaliação Período Experiência - GDP
 XML: `XMLs para teste/Gestão_de_Pessoas_-_Concurso_Versão_8_Avaliação_Período_Experiência_-_GDP.xml` | Supravizio 19.1.1 | SubProcessoId 14157 | DesenhoProcessoId 2103 | ProcessoId 411
-Órgão dono: 3000009431 - SETOR DE SUPERVISAO DOS SERVICOS COMPARTILHADOS | Responsável: ADIR CORDEIRO DOS SANTOS FILHO
+Órgão dono: 3000009431 - SETOR DE SUPERVISAO DOS SERVICOS COMPARTILHADOS | Responsável: NOMEDK SOBRENOMEDK DOS SOBRENOMEDK SOBRENOMEDK
 Classe do subprocesso: CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadorResponsavel; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Avaliação de Desempenho (AVALDESEM)
 

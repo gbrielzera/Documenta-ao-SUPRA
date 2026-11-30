@@ -1,7 +1,7 @@
 # Fluxo: Parecer Orçamentário (PARECERORCAMETARIO) — versão 10
 Caminho: Fluxos > Orçamento Versão 10 Parecer Orçamentário
 XML: `XMLs para teste/Orçamento_Versão_10_Parecer_Orçamentário.xml` | Supravizio 19.1.1 | SubProcessoId 13899 | DesenhoProcessoId 2036 | ProcessoId 189
-Órgão dono: 3000009431 - SETOR DE SUPERVISAO DOS SERVICOS COMPARTILHADOS | Responsável: ADIR CORDEIRO DOS SANTOS FILHO
+Órgão dono: 3000009431 - SETOR DE SUPERVISAO DOS SERVICOS COMPARTILHADOS | Responsável: NOMEDK SOBRENOMEDK DOS SOBRENOMEDK SOBRENOMEDK
 Classe do subprocesso: DescricaoCliente=Parecer Orçamentário; CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadorResponsavel; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 
 ## Grafo do fluxo
@@ -27,7 +27,7 @@ Responsável: Responsável atual (papel 36)
 ### [212284] EventoFinal ""
 
 ### [212285] EventoIntermediarioMensagem "Orçamento para Investimento"
-Config: ListaDestinatarios=dioge@bbts.com.br;beatriz.vieira@bbts.com.br;fernando.guedes@bbts.com.br; AnexarTodosDocumentos=true
+Config: ListaDestinatarios=dioge@bbts.com.br;nomevs.sobrenomevs@bbts.com.br;nomecl.sobrenomecl@bbts.com.br; AnexarTodosDocumentos=true
 ModeloComunicado: Novos Negócios - Orçamento para Investimento
 Corpo do comunicado: Prezados,
 Seguem anexas às informações de nova oportunidade de negócio referente ao Projeto OrdemServico.Assunto, conduzida pelo chamado de número OrdemServico.Numero (Link.Edicao Worklist).
@@ -39,8 +39,8 @@ Central d…
 
 ### [212286] LinkInicial ""
 Config: TipoMensagem=MensagemProcesso
-- Associação de subprocesso: AssociacaoId=961; Nome=BRUNO ROBERTO OLIVEIRA PRADO; FraseAssociacao=Portal de Estruturação de Negócios (Projeto) -> Parecer Orçamentário
-- Associação de subprocesso: AssociacaoId=1582; Nome=BRUNO ROBERTO OLIVEIRA PRADO; FraseAssociacao=Alvo: Parecer Jurídico
+- Associação de subprocesso: AssociacaoId=961; Nome=NOMEDT SOBRENOMEDT SOBRENOMEDT SOBRENOMEDT; FraseAssociacao=Portal de Estruturação de Negócios (Projeto) -> Parecer Orçamentário
+- Associação de subprocesso: AssociacaoId=1582; Nome=NOMEDT SOBRENOMEDT SOBRENOMEDT SOBRENOMEDT; FraseAssociacao=Alvo: Parecer Jurídico
 
 ## Papéis usados
 ### papel 372: Fila Controladoria

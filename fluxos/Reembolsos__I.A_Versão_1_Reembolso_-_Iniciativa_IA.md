@@ -1,7 +1,7 @@
 # Fluxo: Reembolso - Iniciativa IA (REEMBOLSOINICIATIVAIA) — versão 1
 Caminho: Fluxos > Reembolsos  I.A Versão 1 Reembolso - Iniciativa IA
 XML: `XMLs para teste/Reembolsos__I.A_Versão_1_Reembolso_-_Iniciativa_IA.xml` | Supravizio 19.1.1 | SubProcessoId 23308 | DesenhoProcessoId 3116 | ProcessoId 804
-Órgão dono: 3000003612 - CENTRO DE SERVICOS COMPARTILHADOS PESSOAL | Responsável: WANNE MARIA PASSOS RODRIGUES
+Órgão dono: 3000003612 - CENTRO DE SERVICOS COMPARTILHADOS PESSOAL | Responsável: NOMEST SOBRENOMEST SOBRENOMEST SOBRENOMEST
 Classe do subprocesso: Objetivo=Reembolso - Iniciativa IA; DescricaoCliente=Reembolso - Iniciativa IA; MetodoPriorizacaoId=2; CriterioChargeBack=Nenhum; RegraAutorizacao=Publico; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Reembolso Auxílio PCD Terapias - Planos de Saúde (Modalidade Reembolso BBTS)  (RPCDTERAPIAS); Reembolso Auxílio PCD Terapias - Consultas Avulsas (Particulares) (RPCDCONSULTAS); Pré-escola ou Auxílio Babá (13 até 83 meses) (PREESCOLACOLABORADOR); Ótico (OTICOCOLABORADOR); Medicamento (MEDICAMENTOCOLABORADOR); Creche ou Auxílio Babá (CRECHECOLABORADOR); Auxílio para Filho com Deficiência (ESCOLA); Auxílio Odontológico (AUXODONTOLOGICO)
 
@@ -3346,7 +3346,7 @@ Tipo=RelacaoPessoas | pessoas: Fila CSC - Pendente de Aprovação
 ### papel 1310: Gerente Cesec PES
 Tipo=RelacaoOrgaos
 ### papel 941: Cesec-PEAD Marina
-Tipo=RelacaoPessoas | pessoas: MARINA DE MELO RIBEIRO MATSUI
+Tipo=RelacaoPessoas | pessoas: NOMETS DE SOBRENOMETS SOBRENOMETS SOBRENOMETS
 ### papel 1: Sistema
 Tipo=RelacaoPessoas | pessoas: Sistema
 ### papel 312: Cliente e Favorecido Cobra

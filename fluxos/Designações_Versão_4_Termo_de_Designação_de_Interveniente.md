@@ -1,7 +1,7 @@
 # Fluxo: Termo de Designação de Interveniente  (TERMODEDESIGNACAO) — versão 4
 Caminho: Fluxos > Designações Versão 4 Termo de Designação de Interveniente 
 XML: `XMLs para teste/Designações_Versão_4_Termo_de_Designação_de_Interveniente_.xml` | Supravizio 19.1.1 | SubProcessoId 21106 | DesenhoProcessoId 2949 | ProcessoId 496
-Órgão dono: 3000003140 - DIVISAO DE GESTAO DE CONTRATOS COM FORNECEDORES | Responsável: DIEGO ALVES DA SILVA
+Órgão dono: 3000003140 - DIVISAO DE GESTAO DE CONTRATOS COM FORNECEDORES | Responsável: NOMEFO SOBRENOMEFO DA SOBRENOMEFO
 Classe do subprocesso: DescricaoCliente=Termo de Designação de Interveniente; CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadorMacroprocesso; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 
 ## Grafo do fluxo
@@ -188,7 +188,7 @@ for linha2 in lista.Rows:
 
     
 if tipoDesignacao.ToString() == 'FISCALIZACAO_ADMINISTRATIVA':
-    emailGestor = 'andrea.rezende@bbts.com.br'
+    emailGestor = 'nomeck.sobrenomeck@bbts.com.br'
     Mensagem.Destinatarios.Add(emailGestor)
     
 else:

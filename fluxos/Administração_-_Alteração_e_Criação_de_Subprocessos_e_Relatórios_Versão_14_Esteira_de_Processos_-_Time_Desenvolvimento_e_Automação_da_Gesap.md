@@ -1,7 +1,7 @@
 # Fluxo: Esteira de Processos - Time Desenvolvimento e Automação da Gesap (TIMEDEVCSC) — versão 14
 Caminho: Fluxos > Administração - Alteração e Criação de Subprocessos e Relatórios Versão 14 Esteira de Processos - Time Desenvolvimento e Automação da Gesap
 XML: `XMLs para teste/Administração_-_Alteração_e_Criação_de_Subprocessos_e_Relatórios_Versão_14_Esteira_de_Processos_-_Time_Desenvolvimento_e_Automação_da_Gesap.xml` | Supravizio 19.1.1 | SubProcessoId 21080 | DesenhoProcessoId 2948 | ProcessoId 423
-Órgão dono: 3000009430 - DIVISAO DE GERENCIAMENTO DOS SERVICOS COMPARTILHADOS | Responsável: LUCAS DA SILVA DURAO OLIVEIRA
+Órgão dono: 3000009430 - DIVISAO DE GERENCIAMENTO DOS SERVICOS COMPARTILHADOS | Responsável: NOMEDS DA SOBRENOMEDS SOBRENOMEDS SOBRENOMEDS
 Classe do subprocesso: Objetivo=Esteira de Processos - Time Desenvolvimento CSC; DescricaoCliente=Esteira de Processos - Time Desenvolvimento e Automação da Gesap; CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadorMacroprocesso; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Esteira de Processos - Time Desenvolvimento e Automação da Gesap (TIMEDESENVCSC)
 
@@ -82,7 +82,7 @@ Formulario['CAMINHO_SUBPROCESSO'].Habilitado = False
   - COMBOBOX_II "Tipo de Solicitação" [DropDownList String → CPE_BOOTCAMP.COMBOBOX_II]
   - CAMINHO_SUBPROCESSO "Caminho do Subprocesso" [Memo String → CPE_ORDEM_SERVICO.CAMINHO_SUBPROCESSO] obrigatório
   - JUSTIFICATIVA5 "Justificativa DISEC" [Memo String → CPE_CONTRATOS02.JUSTIFICATIVA5]
-- Associação de subprocesso: AssociacaoId=1633; Nome=LUCAS DA SILVA DURAO OLIVEIRA; FraseAssociacao=Disec --> Time desenvolvimento Gesap
+- Associação de subprocesso: AssociacaoId=1633; Nome=NOMEDS DA SOBRENOMEDS SOBRENOMEDS SOBRENOMEDS; FraseAssociacao=Disec --> Time desenvolvimento Gesap
 
 ### [339739] EventoIntermediarioMensagem "Ajuste de informações"
 Destinatário: Cliente (papel 18)
@@ -325,7 +325,7 @@ else:
     Atores.Adiciona(OrdemServico.Cliente, "Favorecido")
 ```
 ### papel 1452: Gestor Time Desenvolvimento Gesap
-Tipo=RelacaoPessoas | pessoas: LUCAS DA SILVA DURAO OLIVEIRA
+Tipo=RelacaoPessoas | pessoas: NOMEDS DA SOBRENOMEDS SOBRENOMEDS SOBRENOMEDS
 
 ## Campos customizados usados (definição global)
 

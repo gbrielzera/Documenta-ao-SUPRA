@@ -259,7 +259,7 @@ from Venki.Supravizio.Processo.Custom import Ator
 Atores.Adiciona(OrdemServico.Cliente, "Pessoa informada como Cliente na Ordem de Serviço")
 ```
 ### papel 1474: Gestor de Centro -  CEEST
-Tipo=RelacaoPessoas | pessoas: ELIEZER RODRIGUES OLIVEIRA JUNIOR, VANESSA RODRIGUES GIAVONI
+Tipo=RelacaoPessoas | pessoas: NOMEVJ SOBRENOMEVJ SOBRENOMEVJ SOBRENOMEVJ, NOMEYK SOBRENOMEYK SOBRENOMEYK
 
 ## Campos customizados usados (definição global)
 

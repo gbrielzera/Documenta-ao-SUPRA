@@ -1,7 +1,7 @@
 # Fluxo: Financeiro - Contas a Pagar (CONTASPAGAR) — versão 22
 Caminho: Fluxos > Financeiro - Serviços Gerais Versão 22 Financeiro - Contas a Pagar
 XML: `XMLs para teste/Financeiro_-_Serviços_Gerais_Versão_22_Financeiro_-_Contas_a_Pagar.xml` | Supravizio 19.1.1 | SubProcessoId 20857 | DesenhoProcessoId 2796 | ProcessoId 150
-Órgão dono: 3000003110 - DIVISAO DE FINANCAS | Responsável: MIGUEL PIRES VILELLA
+Órgão dono: 3000003110 - DIVISAO DE FINANCAS | Responsável: NOMEKN SOBRENOMEKN SOBRENOMEKN
 Classe do subprocesso: DescricaoCliente=Contas a Pagar; CriterioChargeBack=Nenhum; RegraAutorizacao=Publico; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Contas a Pagar (CONTASPAGAR)
 

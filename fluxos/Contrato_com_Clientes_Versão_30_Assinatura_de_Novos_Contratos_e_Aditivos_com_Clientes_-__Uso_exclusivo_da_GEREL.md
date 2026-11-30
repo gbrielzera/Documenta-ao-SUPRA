@@ -1,7 +1,7 @@
 # Fluxo: Assinatura de Novos Contratos e Aditivos com Clientes - (Uso exclusivo da GEREL)" (ASSINATURACONTRATOSADITIVOS) — versão 30
 Caminho: Fluxos > Contrato com Clientes Versão 30 Assinatura de Novos Contratos e Aditivos com Clientes - (Uso exclusivo da GEREL)''
 XML: `XMLs para teste/Contrato_com_Clientes_Versão_30_Assinatura_de_Novos_Contratos_e_Aditivos_com_Clientes -_(Uso_exclusivo_da_GEREL)''.xml` | Supravizio 19.1.1 | SubProcessoId 20590 | DesenhoProcessoId 2897 | ProcessoId 101
-Órgão dono: 3000009431 - SETOR DE SUPERVISAO DOS SERVICOS COMPARTILHADOS | Responsável: TIAGO MARTINS GUEDES
+Órgão dono: 3000009431 - SETOR DE SUPERVISAO DOS SERVICOS COMPARTILHADOS | Responsável: NOMEPM SOBRENOMEPM SOBRENOMEPM
 Classe do subprocesso: Objetivo=Fluxo de assinatura de contratos e aditivos já finalizados.; DescricaoCliente=Assinatura de Novos Contratos e Aditivos com Clientes - (Uso exclusivo da GEREL)"; CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadorResponsavel; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; ObjetivoPlano=Fluxo de assinatura de contratos e aditivos já finalizados.; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Assinatura de Novos Contratos e Aditivos (ASSINATURACONTRATOSADITIVOS)
 

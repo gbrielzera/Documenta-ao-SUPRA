@@ -1,7 +1,7 @@
 # Fluxo: Parecer da LGPD (PARECERLGPD) — versão 32
 Caminho: Fluxos > Nova Estruturação de Negócios Versão 32 Parecer da LGPD
 XML: `XMLs para teste/Nova_Estruturação_de_Negócios_Versão_32_Parecer_da_LGPD.xml` | Supravizio 19.1.1 | SubProcessoId 20714 | DesenhoProcessoId 2906 | ProcessoId 79
-Órgão dono: 3000009431 - SETOR DE SUPERVISAO DOS SERVICOS COMPARTILHADOS | Responsável: ADIR CORDEIRO DOS SANTOS FILHO
+Órgão dono: 3000009431 - SETOR DE SUPERVISAO DOS SERVICOS COMPARTILHADOS | Responsável: NOMEDK SOBRENOMEDK DOS SOBRENOMEDK SOBRENOMEDK
 Classe do subprocesso: CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadorResponsavel; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 
 ## Grafo do fluxo
@@ -36,7 +36,7 @@ Responsável: Responsável atual (papel 36)
   - anexo "" classes: Parecer da LGPD — RequeridoInicial=true
 
 ### [329828] EventoIntermediarioMensagem "Novos Negócios - Parecer da LGPD"
-Config: ListaDestinatarios=privacidade@bbts.com.br;ext-ramagalhaes@bbts.com.br
+Config: ListaDestinatarios=privacidade@bbts.com.br;nomeaq.sobrenomeaq@bbts.com.br
 ModeloComunicado: Novos Negócios - Parecer da LGPD
 ClasseAnexoResposta: Parecer da LGPD
 Corpo do comunicado: Prezados,

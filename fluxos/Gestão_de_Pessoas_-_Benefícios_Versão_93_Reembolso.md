@@ -1,7 +1,7 @@
 # Fluxo: Reembolso (CSCREEMBOLSO) — versão 93
 Caminho: Fluxos > Gestão de Pessoas - Benefícios Versão 93 Reembolso
 XML: `XMLs para teste/Gestão_de_Pessoas_-_Benefícios_Versão_93_Reembolso.xml` | Supravizio 19.1.1 | SubProcessoId 23573 | DesenhoProcessoId 3125 | ProcessoId 105
-Órgão dono: 3000003210 - DIVISAO DE BENEFICIOS E MOVIMENTACOES DE PESSOAL | Responsável: PALOMA SABINE AMADO ROSA VARGAS
+Órgão dono: 3000003210 - DIVISAO DE BENEFICIOS E MOVIMENTACOES DE PESSOAL | Responsável: NOMEIL SOBRENOMEIL SOBRENOMEIL SOBRENOMEIL SOBRENOMEIL
 Classe do subprocesso: Objetivo=Reembolso; DescricaoCliente=Reembolso; CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadorMacroprocesso; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; ObjetivoPlano=Reembolso; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Reembolso Auxílio PCD Terapias - Consultas Avulsas (Particulares) (RPCDCONSULTAS); Reembolso Auxílio PCD Terapias - Planos de Saúde (Modalidade Reembolso BBTS)  (RPCDTERAPIAS); Creche ou Auxílio Babá (CRECHECOLABORADOR); Pré-escola ou Auxílio Babá (13 até 83 meses) (PREESCOLACOLABORADOR); Auxílio para Filho com Deficiência (ESCOLA); Auxílio Odontológico (AUXODONTOLOGICO); Medicamento (MEDICAMENTOCOLABORADOR); Ótico (OTICOCOLABORADOR)
 
@@ -327,7 +327,7 @@ Declaro que o reembolso solicitado não se refere a medicamentos com finalidade 
   - LISTA_NF "Lista de NF(COO)" [DataGrid RecordList → Z_00143_LISTA_NF.LISTA_NF] obrigatório
     - coluna CNPJ obrigatório
     - coluna NUMERO_NF obrigatório
-- Associação de subprocesso: AssociacaoId=324; Nome=ADIR CORDEIRO DOS SANTOS FILHO; FraseAssociacao=Chatbot -> Reembolso Medicamento
+- Associação de subprocesso: AssociacaoId=324; Nome=NOMEDK SOBRENOMEDK DOS SOBRENOMEDK SOBRENOMEDK; FraseAssociacao=Chatbot -> Reembolso Medicamento
 
 ### [377658] LinkInicial "Reembolso Pré-Escola"
 Config: TipoMensagem=MensagemProcesso
@@ -340,7 +340,7 @@ Config: TipoMensagem=MensagemProcesso
   - REEMBOLSO_DECLARACAO "Declaro que não recebo de outra instituição, reembolso creche/pré-escola para este dependente." [CheckBox Boolean → CP_ORDEM_SERVICO.REEMBOLSO_DECLARACAO] obrigatório
   - REEMBOLSO_DECLARACAO_ESCOLA "Declaro que não recebo de outra instituição, reembolso escola para este dependente." [CheckBox Boolean → CP_ORDEM_SERVICO.REEMBOLSO_DECLARACAO_ESCOLA] obrigatório
   - VALOR_MENSALIDADE "Valor da mensalidade" [TextBox Decimal → CP_ORDEM_SERVICO.VALOR_MENSALIDADE] obrigatório
-- Associação de subprocesso: AssociacaoId=326; Nome=ADIR CORDEIRO DOS SANTOS FILHO; FraseAssociacao=Chat Bot Reembolso Pré-escola -> Reembolso
+- Associação de subprocesso: AssociacaoId=326; Nome=NOMEDK SOBRENOMEDK DOS SOBRENOMEDK SOBRENOMEDK; FraseAssociacao=Chat Bot Reembolso Pré-escola -> Reembolso
 
 ### [377659] LinkInicial "Reembolso Creche"
 Config: TipoMensagem=MensagemProcesso
@@ -353,7 +353,7 @@ Config: TipoMensagem=MensagemProcesso
   - REEMBOLSO_DECLARACAO "Declaro que não recebo de outra instituição, reembolso creche/pré-escola para este dependente." [CheckBox Boolean → CP_ORDEM_SERVICO.REEMBOLSO_DECLARACAO] obrigatório
   - REEMBOLSO_DECLARACAO_ESCOLA "Declaro que não recebo de outra instituição, reembolso escola para este dependente." [CheckBox Boolean → CP_ORDEM_SERVICO.REEMBOLSO_DECLARACAO_ESCOLA] obrigatório
   - VALOR_MENSALIDADE "Valor da mensalidade" [TextBox Decimal → CP_ORDEM_SERVICO.VALOR_MENSALIDADE] obrigatório
-- Associação de subprocesso: AssociacaoId=349; Nome=ADIR CORDEIRO DOS SANTOS FILHO; FraseAssociacao=Reembolso Creche Chatbot -> Reembolso Creche
+- Associação de subprocesso: AssociacaoId=349; Nome=NOMEDK SOBRENOMEDK DOS SOBRENOMEDK SOBRENOMEDK; FraseAssociacao=Reembolso Creche Chatbot -> Reembolso Creche
 
 ### [377660] EventoIntermediarioMensagem "Solicitação de Reembolso"
 Destinatário: Fila CSC - Benefícios (papel 524)
@@ -376,7 +376,7 @@ Config: TipoMensagem=MensagemProcesso
   - REEMBOLSO_DECLARACAO_ESCOLA "Declaro que não recebo de outra instituição, reembolso escola para este dependente." [CheckBox Boolean → CP_ORDEM_SERVICO.REEMBOLSO_DECLARACAO_ESCOLA] obrigatório
   - VALOR_MENSALIDADE "Valor da mensalidade" [TextBox Decimal → CP_ORDEM_SERVICO.VALOR_MENSALIDADE] obrigatório
   - FAVORECIDO_COBRA "Colaborador BBTS" [DropDownList String → CP_ORDEM_SERVICO.FAVORECIDO_COBRA] obrigatório
-- Associação de subprocesso: AssociacaoId=557; Nome=ADIR CORDEIRO DOS SANTOS FILHO; FraseAssociacao=Chatbot Reembolso Auxílio para Filho com Deficiência -> Reembolso
+- Associação de subprocesso: AssociacaoId=557; Nome=NOMEDK SOBRENOMEDK DOS SOBRENOMEDK SOBRENOMEDK; FraseAssociacao=Chatbot Reembolso Auxílio para Filho com Deficiência -> Reembolso
 
 ### [377662] LinkInicial "Reembolso Odontológico"
 Config: TipoMensagem=MensagemProcesso
@@ -393,7 +393,7 @@ Config: TipoMensagem=MensagemProcesso
   - NUM_NOTA_FISCAL "ID da Nota Fiscal" [TextBox Integer → CP_ORDEM_SERVICO.NUM_NOTA_FISCAL]
   - SERVICO_SELECIONADO "Serviço Selecionado" [TextBox String → CP_ORDEM_SERVICO.SERVICO_SELECIONADO]
   - aSSUNTO
-- Associação de subprocesso: AssociacaoId=351; Nome=ADIR CORDEIRO DOS SANTOS FILHO; FraseAssociacao=Reembolso Odontológico Chatbot -> Reembolso Odontológico
+- Associação de subprocesso: AssociacaoId=351; Nome=NOMEDK SOBRENOMEDK DOS SOBRENOMEDK SOBRENOMEDK; FraseAssociacao=Reembolso Odontológico Chatbot -> Reembolso Odontológico
 
 ### [377663] EventoFinal "Finalizada Não realizado"
 Responsável: Sistema (papel 1)
@@ -4309,7 +4309,7 @@ DB.ExecuteDataTable("SELECT M.STATUS FROM SV_MESSAGE M INNER JOIN OCORRENCIA O O
 
 ### [377680] LinkInicial "Reembolso Ótico"
 Config: TipoMensagem=MensagemProcesso
-- Associação de subprocesso: AssociacaoId=327; Nome=ADIR CORDEIRO DOS SANTOS FILHO; FraseAssociacao=Chatbot Reembolso Òtico -> Reembolso
+- Associação de subprocesso: AssociacaoId=327; Nome=NOMEDK SOBRENOMEDK DOS SOBRENOMEDK SOBRENOMEDK; FraseAssociacao=Chatbot Reembolso Òtico -> Reembolso
 
 ### [377681] Tarefa "Inserir dados no ERP"
 Referência: Insira os dados no ERP conforme normativo
@@ -4665,7 +4665,7 @@ Tipo=RelacaoPessoas | pessoas: Sistema
 ### papel 461: Fila CSC - Pendente de Aprovação
 Tipo=RelacaoPessoas | pessoas: Fila CSC - Pendente de Aprovação
 ### papel 941: Cesec-PEAD Marina
-Tipo=RelacaoPessoas | pessoas: MARINA DE MELO RIBEIRO MATSUI
+Tipo=RelacaoPessoas | pessoas: NOMETS DE SOBRENOMETS SOBRENOMETS SOBRENOMETS
 ### papel 1310: Gerente Cesec PES
 Tipo=RelacaoOrgaos
 ### papel 385: Favorecido Todos

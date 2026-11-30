@@ -1,7 +1,7 @@
 # Fluxo: Indenização por Lotação em base Destacada (Abertura em Lote) (BASEDESTACADALOTE) — versão 68
 Caminho: Fluxos > Gestão de Pessoas - Serviços Gerais Versão 68 Indenização por Lotação em base Destacada (Abertura em Lote)
 XML: `XMLs para teste/Gestão_de_Pessoas_-_Serviços_Gerais_Versão_68_Indenização_por_Lotação_em_base_Destacada_(Abertura_em_Lote).xml` | Supravizio 19.1.1 | SubProcessoId 21133 | DesenhoProcessoId 2889 | ProcessoId 113
-Órgão dono: 2000004019 - DIVISAO DE APOIO A REDE DE SERVICOS | Responsável: CARLOS ALBERTO REZENDE SOUZA NETO
+Órgão dono: 2000004019 - DIVISAO DE APOIO A REDE DE SERVICOS | Responsável: NOMERE SOBRENOMERE SOBRENOMERE SOBRENOMERE SOBRENOMERE
 Classe do subprocesso: Objetivo=Indenização por Lotação em base Destacada (Abertura em Lote); DescricaoCliente=Indenização por Lotação em base Destacada (Abertura em Lote); CriterioChargeBack=Nenhum; RegraAutorizacao=Publico; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Orgao; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Indenização por lotação em base destacada (IDENIZACAO)
 

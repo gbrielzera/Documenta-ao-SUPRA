@@ -2718,7 +2718,7 @@ OrdemServico	N_CONTRATO_CONSIG	Número do Contrato	String	TextBox	CP_ORDEM_SERVI
 OrdemServico	N_DEDU_PERMA	Não Dedutível Permanente	String	DropDownList	CPE_FINANCEIRO	N_DEDU_PERMA			3 - Adição Permanente
 OrdemServico	N_GERENTE_DO_NEGOCIO	Gerência do Negócio	String	TextBox	CPE_NEGOCIOS	N_GERENTE_DO_NEGOCIO			
 OrdemServico	N_GESTOR_NEGOCIO	Gestor Executivo do Negócio	String	TextBox	CPE_NEGOCIOS	N_GESTOR_NEGOCIO			
-OrdemServico	N_GESTOR_PRODUTO	Gestor do Produto	String	DropDownList	CPE_NEGOCIOS	N_GESTOR_PRODUTO			Bruno da Silva Azevedo; Douglas de Castro Almeida; Marco Portella de Andrade; Maura Medeiros Rezende de Souza; Marcone C
+OrdemServico	N_GESTOR_PRODUTO	Gestor do Produto	String	DropDownList	CPE_NEGOCIOS	N_GESTOR_PRODUTO			Nomecp da Sobrenomecp Sobrenomecp; Nomedh de Sobrenomedh Sobrenomedh; Nomejx Sobrenomejx de Sobrenomejx; Nometf Sobrenometf Sobrenometf de Sobrenometf; Nomeku SOBRENOMEKU
 OrdemServico	NÚMERO DA NOTA FISCAL	Numero da Nota Fiscal	String	TextBox	CP_ORDEM_SERVICO	NÚMERO_DA_NOTA_FISCAL			
 OrdemServico	NÚMERO DO CHAMADO	Número do Chamado	Integer	TextBox	CP_ORDEM_SERVICO	NUMERO_DO_CHAMADO	12		
 OrdemServico	NÚMERO DO PROCESSO LICITATÓRIO	Nº do processo licitatório	String	TextBox	CP_ORDEM_SERVICO	NÚMERO_DO_PROCESSO_LICITATÓRIO			

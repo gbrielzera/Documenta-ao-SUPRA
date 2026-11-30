@@ -1,7 +1,7 @@
 # Fluxo: Comunicação de Acidente de Trabalho - CAT (CAT) — versão 1
 Caminho: Fluxos > Comunicação de Acidente de Trabalho - CAT Versão 1 Comunicação de Acidente de Trabalho - CAT
 XML: `XMLs para teste/Comunicação_de_Acidente_de_Trabalho_-_CAT_Versão_1_Comunicação_de_Acidente_de_Trabalho_-_CAT.xml` | Supravizio 19.1.1 | SubProcessoId 20267 | DesenhoProcessoId 2866 | ProcessoId 758
-Órgão dono: 3000003200 - GERENCIA DE PESSOAS | Responsável: JEAN DE SOUSA ESTEVES FOGGIA
+Órgão dono: 3000003200 - GERENCIA DE PESSOAS | Responsável: NOMETV DE SOBRENOMETV SOBRENOMETV SOBRENOMETV
 Classe do subprocesso: DescricaoCliente=Comunicação de Acidente de Trabalho - CAT; CriterioChargeBack=Nenhum; RegraAutorizacao=Publico; AcessoTotalAdmin=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: CAT - Inicial (CATINICIAL); CAT - Reabertura (CATREABERTURA); CAT - Comunicado de Óbito (CATCOMUNICADODEOBITO)
 
@@ -238,7 +238,7 @@ else:
 
 ### [324341] EventoIntermediarioMensagem "Aviso sobre abertura de Ordem de Serviço"
 Destinatário: Analista CAT (papel 1159)
-Config: ListaDestinatarios=jean.foggia@bbts.com.br;saudeocupacional@bbtecno.com.br; saude@bbts.com.br; EnviaMensagemIndividual=true
+Config: ListaDestinatarios=nomeis.sobrenomeis@bbts.com.br;saudeocupacional@bbtecno.com.br; saude@bbts.com.br; EnviaMensagemIndividual=true
 ModeloComunicado: Aviso sobre Abertura de Chamado
 Corpo do comunicado: Prezados(as),
 Foi aberta a Ordem de Serviço nº OrdemServico.Numero referente ao assunto: OrdemServico.SubProcesso .
@@ -421,7 +421,7 @@ from Venki.Supravizio.Processo.Custom import Ator
 Atores.Adiciona(OrdemServico.Favorecido)
 ```
 ### papel 1159: Analista CAT
-Tipo=RelacaoPessoas | pessoas: MARIA ANGELICA RODRIGUES MACHADO DA SILVA, CECILIA GOMES DE SOUSA, ROSECLAIR DOS SANTOS PINTO
+Tipo=RelacaoPessoas | pessoas: NOMEJI SOBRENOMEJI SOBRENOMEJI SOBRENOMEJI DA SOBRENOMEJI, NOMEMD SOBRENOMEMD DE SOBRENOMEMD, NOMECH DOS SOBRENOMECH SOBRENOMECH
 ### papel 36: Responsável atual
 Tipo=PessoaOrdemServico; NomeCampoOcorrencia=Nativo.OrdemServico.Responsável
 **ScriptSelecaoAtores**

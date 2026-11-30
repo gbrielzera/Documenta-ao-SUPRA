@@ -1,7 +1,7 @@
 # Fluxo: Precificação e Orçamento (PREORC) — versão 10
 Caminho: Fluxos > Gestão de Custos Versão 10 Precificação e Orçamento
 XML: `XMLs para teste/Gestão_de_Custos_Versão_10_Precificação_e_Orçamento.xml` | Supravizio 19.1.1 | SubProcessoId 20807 | DesenhoProcessoId 2922 | ProcessoId 76
-Órgão dono: 3000009350 - DIVISAO DE PRECIFICAO E AVALIACAO DE NEGOCIOS | Responsável: PRISCILA SARAIVA VALENTIM BUARQUE
+Órgão dono: 3000009350 - DIVISAO DE PRECIFICAO E AVALIACAO DE NEGOCIOS | Responsável: NOMEXX SOBRENOMEXX SOBRENOMEXX SOBRENOMEXX
 Classe do subprocesso: Objetivo=Precificação e Orçamento; DescricaoCliente=Precificação e Orçamento; CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadoresGrupoEnvolvido; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Precificação e Orçamento (PRECORC)
 
@@ -231,7 +231,7 @@ if (DBNull.Value.Equals(cronograma["DATA_FIM_ATIVIDADE"]) != True ):
   - anexo "Planilha de Preço (versão final)" classes: Planilha de preço (versão final) — RequeridoInicial=true; IncluirPaginaAssinatura=true
 
 ### [331428] EventoIntermediarioMensagem "Aviso de Encaminhamento de chamado"
-Config: Codigo=PO_AVISO_COORD; ListaDestinatarios=aluis.souza@bbts.com.br;dipav@bbts.com.br
+Config: Codigo=PO_AVISO_COORD; ListaDestinatarios=nomegm.sobrenomegm@bbts.com.br;dipav@bbts.com.br
 ModeloComunicado: Aviso sobre encaminhamento
 Corpo do comunicado: OrdemServico.Cliente.Nome,
 Foi encaminhado o chamado interno OrdemServico.Numero - OrdemServico.Assunto.

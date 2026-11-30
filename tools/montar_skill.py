@@ -36,9 +36,9 @@ def adaptar(texto):
     return texto
 
 
-RE_EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@(?:bbts|bbtecno)\.com\.br", re.I)
-RE_RESP = re.compile(r"(Responsável: )[A-ZÀ-Ú][A-ZÀ-Ú .'-]{5,}")
-RE_PESSOAS = re.compile(r"(\| pessoas: )[^\n]+")
+RE_EMAIL = re.compile(r"\b(?!nome[a-z]{2}\.)[A-Za-z0-9._%+-]+@(?:bbts|bbtecno)\.com\.br", re.I)
+RE_RESP = re.compile(r"(Responsável: )(?!NOME[A-Z]{2})[A-ZÀ-Ú][A-ZÀ-Ú .'-]{5,}")
+RE_PESSOAS = re.compile(r"(\| pessoas: )(?!NOME[A-Z]{2})[^\n]+")
 
 
 def mascarar_pessoais(banco):

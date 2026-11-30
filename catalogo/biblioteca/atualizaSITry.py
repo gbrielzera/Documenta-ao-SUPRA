@@ -27,7 +27,7 @@ def trySi(tabela, usuarioRede, dtAgi, numeroOS):
             try:
                 DB.ExecuteNonQuery(qryU)
             except Exception as erro:
-                #Utils.SendMail("ivo.araujo@bbtecno.com.br", "ivo.araujo@bbtecno.com.br", "Erro qryU", qryU.ToString())
+                #Utils.SendMail("nomelz.sobrenomelz@bbtecno.com.br", "nomelz.sobrenomelz@bbtecno.com.br", "Erro qryU", qryU.ToString())
                 #Utils.LogError("Erro : "+ erro.Message, "Erro")
             
             # cria novo registro ativo

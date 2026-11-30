@@ -1,7 +1,7 @@
 # Fluxo: Recebimento de Ferramentas (RECEBEFERRAMENTA) — versão 11
 Caminho: Fluxos > Serviços Assistência Técnica Versão 11 Recebimento de Ferramentas
 XML: `XMLs para teste/Serviços_Assistência_Técnica_Versão_11_Recebimento_de_Ferramentas.xml` | Supravizio 19.1.1 | SubProcessoId 15668 | DesenhoProcessoId 2472 | ProcessoId 31
-Órgão dono: 2000004019 - DIVISAO DE APOIO A REDE DE SERVICOS | Responsável: JOSE AFRANIO ARAUJO BRANDAO
+Órgão dono: 2000004019 - DIVISAO DE APOIO A REDE DE SERVICOS | Responsável: NOMETF SOBRENOMETF SOBRENOMETF SOBRENOMETF
 Classe do subprocesso: Objetivo=Recebimento de Ferramentas; DescricaoCliente=Recebimento de Ferramentas; CriterioChargeBack=Nenhum; RegraAutorizacao=Publico; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Recebimento de Ferramenta (RECEBIMENTOFERRAMENTA)
 

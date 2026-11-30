@@ -1,7 +1,7 @@
 # Fluxo: Indenização por Lotação em Base Destacada (IDENIZACAOBASE) — versão 68
 Caminho: Fluxos > Gestão de Pessoas - Serviços Gerais Versão 68 Indenização por Lotação em Base Destacada
 XML: `XMLs para teste/Gestão_de_Pessoas_-_Serviços_Gerais_Versão_68_Indenização_por_Lotação_em_Base_Destacada.xml` | Supravizio 19.1.1 | SubProcessoId 21132 | DesenhoProcessoId 2889 | ProcessoId 113
-Órgão dono: 2000004019 - DIVISAO DE APOIO A REDE DE SERVICOS | Responsável: CARLOS ALBERTO REZENDE SOUZA NETO
+Órgão dono: 2000004019 - DIVISAO DE APOIO A REDE DE SERVICOS | Responsável: NOMERE SOBRENOMERE SOBRENOMERE SOBRENOMERE SOBRENOMERE
 Classe do subprocesso: Objetivo=Indenização por Base Destacada; DescricaoCliente=Indenização por Lotação em Base Destacada; CriterioChargeBack=Nenhum; RegraAutorizacao=Publico; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Orgao; PublicarApontamentosAA=Nunca; ObjetivoPlano=Indenização por Base Destacada; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Indenização por lotação em base destacada (IDENIZACAO)
 
@@ -69,7 +69,7 @@ for campo in campos:
   - LOG_API "Controle LOG Douglas" [Memo String(2000) → CPE_DADOS.LOG_API] obrigatório
   - VALOR "Valor" [TextBox Decimal → CP_ORDEM_SERVICO.VALOR] obrigatório
   - ID_PERSON "ID da Pessoa" [TextBox String → CP_ORDEM_SERVICO.ID_PERSON] obrigatório
-- Associação de subprocesso: AssociacaoId=1483; Nome=CARLOS ALBERTO REZENDE SOUZA NETO; FraseAssociacao=Base Lote --> Base
+- Associação de subprocesso: AssociacaoId=1483; Nome=NOMERE SOBRENOMERE SOBRENOMERE SOBRENOMERE SOBRENOMERE; FraseAssociacao=Base Lote --> Base
 
 ### [362814] EventoInicial "Indenização por Lotação em Base Destacada"
 Config: DisponibilidadeAplicacoes=SomenteWorkspace; Configuracao={"ServicoIniciador":"IDENIZACAO"}

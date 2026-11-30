@@ -1,7 +1,7 @@
 # Fluxo: Contratação de Jovem Aprendiz (CONJOV) — versão 68
 Caminho: Fluxos > Ascensão Profissional e Movimentação de Pessoas Versão 68 Contratação de Jovem Aprendiz
 XML: `XMLs para teste/Ascensão_Profissional_e_Movimentação_de_Pessoas_Versão_68_Contratação_de_Jovem_Aprendiz.xml` | Supravizio 19.1.1 | SubProcessoId 19889 | DesenhoProcessoId 2804 | ProcessoId 58
-Órgão dono: 3000003210 - DIVISAO DE BENEFICIOS E MOVIMENTACOES DE PESSOAL | Responsável: PALOMA SABINE AMADO ROSA
+Órgão dono: 3000003210 - DIVISAO DE BENEFICIOS E MOVIMENTACOES DE PESSOAL | Responsável: NOMEOD SOBRENOMEOD SOBRENOMEOD SOBRENOMEOD
 Classe do subprocesso: Objetivo=Contratação de Jovem Aprendiz; DescricaoCliente=Contratação de Jovem Aprendiz; CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadorMacroprocesso; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; ObjetivoPlano=Contratação de Jovem Aprendiz; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Gestão de Pessoas - Jovem Aprendiz - Contratação (CSCJACONTRESC)
 

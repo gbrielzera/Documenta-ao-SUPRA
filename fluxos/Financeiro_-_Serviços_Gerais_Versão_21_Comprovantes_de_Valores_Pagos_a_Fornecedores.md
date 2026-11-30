@@ -1,7 +1,7 @@
 # Fluxo: Comprovantes de Valores Pagos a Fornecedores (COMPROVPAGOSFORNECEDORES) — versão 21
 Caminho: Fluxos > Financeiro - Serviços Gerais Versão 21 Comprovantes de Valores Pagos a Fornecedores
 XML: `XMLs para teste/Financeiro_-_Serviços_Gerais_Versão_21_Comprovantes_de_Valores_Pagos_a_Fornecedores.xml` | Supravizio 19.1.1 | SubProcessoId 19812 | DesenhoProcessoId 2795 | ProcessoId 150
-Órgão dono: 3000003110 - DIVISAO DE FINANCAS | Responsável: MIGUEL PIRES VILELLA
+Órgão dono: 3000003110 - DIVISAO DE FINANCAS | Responsável: NOMEKN SOBRENOMEKN SOBRENOMEKN
 Classe do subprocesso: CriterioChargeBack=Nenhum; RegraAutorizacao=Publico; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Comprovantes de Valores Pagos a Fornecedores (COMPROVANTEFORNECEDORES)
 

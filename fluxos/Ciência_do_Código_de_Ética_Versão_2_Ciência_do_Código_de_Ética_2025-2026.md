@@ -1,7 +1,7 @@
 # Fluxo: Ciência do Código de Ética 2025/2026 (CODETICA2324) — versão 2
 Caminho: Fluxos > Ciência do Código de Ética Versão 2 Ciência do Código de Ética 2025-2026
 XML: `XMLs para teste/Ciência_do_Código_de_Ética_Versão_2_Ciência_do_Código_de_Ética_2025-2026.xml` | Supravizio 19.1.1 | SubProcessoId 15202 | DesenhoProcessoId 2412 | ProcessoId 397
-Órgão dono: 3000009431 - SETOR DE SUPERVISAO DOS SERVICOS COMPARTILHADOS | Responsável: ADIR CORDEIRO DOS SANTOS FILHO
+Órgão dono: 3000009431 - SETOR DE SUPERVISAO DOS SERVICOS COMPARTILHADOS | Responsável: NOMEDK SOBRENOMEDK DOS SOBRENOMEDK SOBRENOMEDK
 Classe do subprocesso: Objetivo=Ciência do Código de Ética 2025/2026; DescricaoCliente=Ciência do Código de Ética 2025/2026; CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadorResponsavel; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Ciência do código de ética (ACEITACODETICA)
 

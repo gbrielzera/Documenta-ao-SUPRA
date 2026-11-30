@@ -1,7 +1,7 @@
 # Fluxo: Precificação e Orçamento (PREORC) — versão 9
 Caminho: Fluxos > Gestão de Custos Versão 9 Precificação e Orçamento
 XML: `XMLs para teste/Gestão_de_Custos_Versão_9_Precificação_e_Orçamento.xml` | Supravizio 19.1.1 | SubProcessoId 11717 | DesenhoProcessoId 1790 | ProcessoId 76
-Órgão dono: 3000009350 - DIVISAO DE PRECIFICAO E AVALIACAO DE NEGOCIOS | Responsável: PRISCILA SARAIVA VALENTIM BUARQUE
+Órgão dono: 3000009350 - DIVISAO DE PRECIFICAO E AVALIACAO DE NEGOCIOS | Responsável: NOMEXX SOBRENOMEXX SOBRENOMEXX SOBRENOMEXX
 Classe do subprocesso: DescricaoCliente=Precificação e Orçamento; CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadoresGrupoEnvolvido; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Precificação e Orçamento (PRECORC)
 
@@ -75,7 +75,7 @@ if (DBNull.Value.Equals(cronograma["DATA_FIM_ATIVIDADE"]) != True ):
   - anexo "Planilha de Preço (versão final)" classes: Planilha de preço (versão final) — RequeridoInicial=true
 
 ### [179450] EventoIntermediarioMensagem "Aviso de Encaminhamento de chamado"
-Config: Codigo=PO_AVISO_COORD; ListaDestinatarios=braityner.diniz@bbts.com.br;wagnerjose.silva@bbts.com.br;mariajose.lima@bbts.com.br;michael.mota@bbts.com.br;taynara.rocha@bbts.com.br;leandro.lopes@bbts.com.br
+Config: Codigo=PO_AVISO_COORD; ListaDestinatarios=nomesg.sobrenomesg@bbts.com.br;nomexe.sobrenomexe@bbts.com.br;nomegq.sobrenomegq@bbts.com.br;nomeit.sobrenomeit@bbts.com.br;nomezo.sobrenomezo@bbts.com.br;nomeni.sobrenomeni@bbts.com.br
 ModeloComunicado: Aviso sobre encaminhamento
 Corpo do comunicado: OrdemServico.Cliente.Nome,
 Foi encaminhado o chamado interno OrdemServico.Numero - OrdemServico.Assunto.
@@ -96,7 +96,7 @@ Config: Codigo=PRECORC
 - Operação PR0004 Associar Itens Configuração
   - anexo "Consolidação Técnica" classes: Consolidação Técnica — RequeridoInicial=true
 - Associação de subprocesso: AssociacaoId=80; Nome=MARCELO CAVALCANTE DE OLIVEIRA LIMA; FraseAssociacao=Portal Negócios - Precificação
-- Associação de subprocesso: AssociacaoId=781; Nome=BRUNO ROBERTO OLIVEIRA PRADO; FraseAssociacao=Plano de Negócios -> Precificação e Orçamento
+- Associação de subprocesso: AssociacaoId=781; Nome=NOMEDT SOBRENOMEDT SOBRENOMEDT SOBRENOMEDT; FraseAssociacao=Plano de Negócios -> Precificação e Orçamento
 
 ### [179453] LinkInicial "Contratação Unificada"
 Responsável: Precificação - Coordenadores (papel 395)

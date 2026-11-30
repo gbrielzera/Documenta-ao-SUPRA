@@ -1,7 +1,7 @@
 # Fluxo: Cadastro de Trabalhador Temporário/ Posto de Serviço (ERP e/ou Peoplesoft) (GPESSOASTEMPORARIO) — versão 17
 Caminho: Fluxos > Gestão de Pessoas - Trabalhador Temporário Versão 17 Cadastro de Trabalhador Temporário- Posto de Serviço (ERP e-ou Peoplesoft)
 XML: `XMLs para teste/Gestão_de_Pessoas_-_Trabalhador_Temporário_Versão_17_Cadastro_de_Trabalhador_Temporário-_Posto_de_Serviço_(ERP_e-ou_Peoplesoft).xml` | Supravizio 19.1.1 | SubProcessoId 23249 | DesenhoProcessoId 3111 | ProcessoId 121
-Órgão dono: 3000003210 - DIVISAO DE BENEFICIOS E MOVIMENTACOES DE PESSOAL | Responsável: PALOMA SABINE AMADO ROSA VARGAS
+Órgão dono: 3000003210 - DIVISAO DE BENEFICIOS E MOVIMENTACOES DE PESSOAL | Responsável: NOMEIL SOBRENOMEIL SOBRENOMEIL SOBRENOMEIL SOBRENOMEIL
 Classe do subprocesso: Objetivo=Cadastro de Trabalhador Temporário/ Posto de Serviço (ERP e/ou Peoplesoft); DescricaoCliente=Cadastro de Trabalhador Temporário/ Posto de Serviço (ERP e/ou Peoplesoft); CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadoresGrupoEnvolvido; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Desligamento de Trabalhador Temporário (DESTRABALHADORTEMPORARIO); Cadastro de Trabalhador Temporário (CADTRABALHADORTEMPORARIO); Prorrogação de Trabalhador Temporário (PRORTRABALHADORTEMPORARIO); Recadastramento de Trabalhador Temporário (RECADASTRAMENTOPOSTO)
 
@@ -598,7 +598,7 @@ Formulario["DESCRICAODETALHADA"].Habilitado
 #Formulario.ExibeMensagem(categoria.ToString()+' - '+ titulo.ToString()+' - '+descricao.ToString()+' - '+ dtIncio.ToString()+' - '+ dtFim.ToString()+' - '+ idSolic.ToString() +' - '+ nomeColaborador.ToString()+' - '+ matricula.ToString()+' - '+ empresa.ToString()+' - '+ localidade.ToString()+' - '+ uor.ToString())
 #resposta = acessoRede467(categoria, titulo, descricao, dtIncio, dtFim, idSolic, nomeColaborador, matricula, empresa, localidade, uor)
 
-#idSolic = consultaUsuario('leonam.lima@bbts.com.br')
+#idSolic = consultaUsuario('nomela.sobrenomela@bbts.com.br')
 #idSolic=teste()
 #OrdemServico.AdicionaComentario(idSolic.ToString(),False)
 ```

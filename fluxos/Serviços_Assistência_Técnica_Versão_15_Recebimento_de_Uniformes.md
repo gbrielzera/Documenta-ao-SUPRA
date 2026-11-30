@@ -1,7 +1,7 @@
 # Fluxo: Recebimento de Uniformes (RECUNIFORME) — versão 15
 Caminho: Fluxos > Serviços Assistência Técnica Versão 15 Recebimento de Uniformes
 XML: `XMLs para teste/Serviços_Assistência_Técnica_Versão_15_Recebimento_de_Uniformes.xml` | Supravizio 19.1.1 | SubProcessoId 21646 | DesenhoProcessoId 2993 | ProcessoId 31
-Órgão dono: 2000004019 - DIVISAO DE APOIO A REDE DE SERVICOS | Responsável: JOSE AFRANIO ARAUJO BRANDAO
+Órgão dono: 2000004019 - DIVISAO DE APOIO A REDE DE SERVICOS | Responsável: NOMETF SOBRENOMETF SOBRENOMETF SOBRENOMETF
 Classe do subprocesso: DescricaoCliente=Recebimento de Uniformes; CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadorMacroprocesso; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Recebimento de Uniforme (RECEBIMENTOUNIFORME)
 

@@ -1,7 +1,7 @@
 # Fluxo: Projeto Básico Simplificado Eletrônico PBEE (PBEE) — versão 48
 Caminho: Fluxos > Administração - Contratos Versão 48 Projeto Básico Simplificado Eletrônico PBEE
 XML: `XMLs para teste/Administração_-_Contratos_Versão_48_Projeto_Básico_Simplificado_Eletrônico_PBEE.xml` | Supravizio 19.1.1 | SubProcessoId 22970 | DesenhoProcessoId 3088 | ProcessoId 127
-Órgão dono: 3000003410 - DIVISAO DE PLANEJAMENTO E IMPORTACAO | Responsável: RAPHAEL GRUPILO NASCIMENTO
+Órgão dono: 3000003410 - DIVISAO DE PLANEJAMENTO E IMPORTACAO | Responsável: NOMEQY SOBRENOMEQY SOBRENOMEQY
 Classe do subprocesso: Objetivo=Projeto Básico Simplificado Eletrônico PBEE; DescricaoCliente=Projeto Básico Simplificado Eletrônico PBEE (Jefferson); CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadoresGrupoEnvolvido; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Projeto Básico Eletrônico (PBEE)
 
@@ -5924,7 +5924,7 @@ OrdemServico.Salva()
   - FormatoExportacao=PDF
 
 ### [366256] EventoIntermediarioMensagem "Reiteração"
-Config: ListaDestinatarios=cesec.comp@bbts.com.br;rony.baldoino@bbts.com.br
+Config: ListaDestinatarios=cesec.comp@bbts.com.br;nomeqe.sobrenomeqe@bbts.com.br
 ModeloComunicado: Projeto Básico - Aprovação
 Corpo do comunicado: Prezado(a) Cesec,
 O projeto básico foi aprovado.
@@ -5988,7 +5988,7 @@ etapa = u"Unificar Projeto Básico"  # ajuste conforme a etapa do seu evento
 # Exemplos de origem:
 # destinatario = str(OrdemServico.GetCustom("NOME_APROVADOR"))
 # ou, se estiver na tarefa: destinatario = str(OrdemServico.ResponsavelAtual)
-destinatario = "cesec.comp@bbts.com.br;rony.baldoino@bbts.com.br"  # ajuste conforme seu fluxo
+destinatario = "cesec.comp@bbts.com.br;nomeqe.sobrenomeqe@bbts.com.br"  # ajuste conforme seu fluxo
 
 payload = {
     "os": os_numero,
@@ -7402,7 +7402,7 @@ Formulario['MODALIDADE_LICITACAO'].Valor = 'Dispensa de Licitação, Art. 29, In
 
 ### [366258] EventoIntermediarioMensagem "Aviso de aprovação ao Gestor"
 Destinatário: Gerente Divisão Gesap (papel 1359)
-Config: ListaDestinatarios=marcus.pereira@bbts.com.br
+Config: ListaDestinatarios=nomeme.sobrenomeme@bbts.com.br
 ModeloComunicado: Aviso para aprovação
 Corpo do comunicado: Prezado(a),
 O chamado interno OrdemServico.Numero - OrdemServico.Assunto segue para sua aprovação.
@@ -7466,7 +7466,7 @@ etapa = "Aguardar aprovação Gesap-Diage"  # ajuste conforme a etapa do seu eve
 # Exemplos de origem:
 # destinatario = str(OrdemServico.GetCustom("NOME_APROVADOR"))
 # ou, se estiver na tarefa: destinatario = str(OrdemServico.ResponsavelAtual)
-destinatario = "marcus.pereira@bbts.com.br"  # ajuste conforme seu fluxo
+destinatario = "nomeme.sobrenomeme@bbts.com.br"  # ajuste conforme seu fluxo
 
 payload = {
     "os": os_numero,
@@ -13228,7 +13228,7 @@ finally:
 
 ### [366280] EventoIntermediarioMensagem "Aprovação"
 Destinatário: Cliente e Responsavel Atual (papel 544)
-Config: ListaDestinatarios=cesec.comp@bbts.com.br;rony.baldoino@bbts.com.br
+Config: ListaDestinatarios=cesec.comp@bbts.com.br;nomeqe.sobrenomeqe@bbts.com.br
 ModeloComunicado: Projeto Básico - Aprovação
 Corpo do comunicado: Prezado(a) Cesec,
 O projeto básico foi aprovado.
@@ -20700,7 +20700,7 @@ else:
   - FormatoExportacao=PDF
 
 ### [366295] EventoIntermediarioMensagem "PBe - Aviso sobre abertura de chamado"
-Config: ListaDestinatarios=cesec.comp@bbts.com.br;tiago.pires@bbts.com.br;rodrigo.figueiredo@bbts.com.br;rony.baldoino@bbts.com.br; MaximoExecucao=1
+Config: ListaDestinatarios=cesec.comp@bbts.com.br;nomevi.sobrenomevi@bbts.com.br;nomeea.sobrenomeea@bbts.com.br;nomeqe.sobrenomeqe@bbts.com.br; MaximoExecucao=1
 ModeloComunicado: Aviso sobre Abertura de Chamado
 Corpo do comunicado: Prezados(as),
 Foi aberta a Ordem de Serviço nº OrdemServico.Numero referente ao assunto: OrdemServico.SubProcesso .
@@ -20766,7 +20766,7 @@ etapa = "Preencher informações de Faturamento para relatório"  # ajuste confo
 # Exemplos de origem:
 # destinatario = str(OrdemServico.GetCustom("NOME_APROVADOR"))
 # ou, se estiver na tarefa: destinatario = str(OrdemServico.ResponsavelAtual)
-destinatario = "cesec.comp@bbts.com.br;tiago.pires@bbts.com.br;rodrigo.figueiredo@bbts.com.br;rony.baldoino@bbts.com.br"  # ajuste conforme seu fluxo
+destinatario = "cesec.comp@bbts.com.br;nomevi.sobrenomevi@bbts.com.br;nomeea.sobrenomeea@bbts.com.br;nomeqe.sobrenomeqe@bbts.com.br"  # ajuste conforme seu fluxo
 
 payload = {
     "os": os_numero,
@@ -22465,7 +22465,7 @@ Tipo=Composto
 ### papel 1143: Fila Pendencia de Aprovação
 Tipo=RelacaoPessoas | pessoas: Fila CSC - Pendente de Aprovação
 ### papel 1381: Gerente Gemac
-Tipo=RelacaoPessoas | pessoas: ALLINE MENDONCA BARRETO
+Tipo=RelacaoPessoas | pessoas: NOMEDX SOBRENOMEDX SOBRENOMEDX
 
 ## Campos customizados usados (definição global)
 

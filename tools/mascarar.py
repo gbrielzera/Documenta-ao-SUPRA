@@ -1,4 +1,4 @@
-"""Mascara credenciais fixas em catalogo/ e fluxos/ (rodar depois de fluxo.py e antes de commitar).
+"""Mascara credenciais e nomes de pessoas em catalogo/, fluxos/ e guias/ (rodar depois de fluxo.py e antes de commitar).
 
 Uso: python tools/mascarar.py [--verificar]
   --verificar: só lista o que seria mascarado (sai com código 1 se houver algo)
@@ -6,6 +6,8 @@ Uso: python tools/mascarar.py [--verificar]
 import re
 import sys
 from pathlib import Path
+
+import nomes
 
 RAIZ = Path(__file__).resolve().parent.parent
 PASTAS = ("catalogo", "fluxos", "guias")
@@ -57,6 +59,7 @@ def mascarar(texto):
 def main():
     so_verificar = "--verificar" in sys.argv
     total = 0
+    textos = {}
     for pasta in PASTAS:
         for p in sorted((RAIZ / pasta).rglob("*")):
             if not p.is_file() or p.suffix not in (".md", ".py", ".tsv", ".txt"):
@@ -68,8 +71,15 @@ def main():
                 print(f"{p.relative_to(RAIZ).as_posix()[:80]}: {n}")
                 if not so_verificar:
                     p.write_text(novo, encoding="utf-8")
-    print(f"{'a mascarar' if so_verificar else 'mascarados'}: {total}")
-    return 1 if (so_verificar and total) else 0
+            textos[p] = novo
+    trocados, pessoas = nomes.trocar(textos)
+    if not so_verificar:
+        for p, texto in trocados.items():
+            if texto != textos[p]:
+                p.write_text(texto, encoding="utf-8")
+    rotulo = "a mascarar" if so_verificar else "mascarados"
+    print(f"{rotulo}: {total} | nomes e e-mails pessoais: {pessoas}")
+    return 1 if (so_verificar and (total or pessoas)) else 0
 
 
 if __name__ == "__main__":

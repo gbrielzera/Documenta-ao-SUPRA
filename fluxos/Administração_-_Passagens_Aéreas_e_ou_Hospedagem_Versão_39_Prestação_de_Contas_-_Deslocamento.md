@@ -1,7 +1,7 @@
 # Fluxo: Prestação de Contas - Deslocamento (PRESDESLOC) — versão 39
 Caminho: Fluxos > Administração - Passagens Aéreas e ou Hospedagem Versão 39 Prestação de Contas - Deslocamento
 XML: `XMLs para teste/Administração_-_Passagens_Aéreas_e_ou_Hospedagem_Versão_39_Prestação_de_Contas_-_Deslocamento.xml` | Supravizio 19.1.1 | SubProcessoId 21901 | DesenhoProcessoId 2962 | ProcessoId 103
-Órgão dono: 3000008444 - SUP. SERV. COMPART. | Responsável: ADIR CORDEIRO DOS SANTOS FILHO
+Órgão dono: 3000008444 - SUP. SERV. COMPART. | Responsável: NOMEDK SOBRENOMEDK DOS SOBRENOMEDK SOBRENOMEDK
 Classe do subprocesso: Objetivo=Prestação de Contas - Deslocamento; DescricaoCliente=Prestação de Contas - Deslocamento; CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadorMacroprocesso; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 
 ## Grafo do fluxo
@@ -7690,7 +7690,7 @@ Formulario["VALOR_TOTAL_REFEICAO"].Valor  = valorTotalRefeicoes
 #    Formulario["VALOR_TOTAL_REFEICAO"].Valor  = valorTotalRefeicoes        
 #
 #    
-##adjusted by: Fernando Cajango Dias
+##adjusted by: Nomert Sobrenomert Sobrenomert
 # 
 #
 ```
@@ -8359,7 +8359,7 @@ from Venki.Supravizio.Recurso.Custom import Pessoa
   - VALORTOTALPB "Valor de devolução:" [TextBox Decimal → CPE_PRJ_BB.VALORTOTALPB]
   - VALORTOTSEMCOMPROV "Valor total sem necessidade de comprovação" [TextBox Decimal → CPE_CSC.VALORTOTSEMCOMPROV]
   - STRING_ERP "Descrição dos valores a devolver" [TextBox String → CP_ORDEM_SERVICO.STRING_ERP]
-- Associação de subprocesso: AssociacaoId=765; Nome=ADIR CORDEIRO DOS SANTOS FILHO; FraseAssociacao=Deslocamento a Serviço > Prestação de Contas
+- Associação de subprocesso: AssociacaoId=765; Nome=NOMEDK SOBRENOMEDK DOS SOBRENOMEDK SOBRENOMEDK; FraseAssociacao=Deslocamento a Serviço > Prestação de Contas
 
 ### [347990] EventoIntermediarioMensagem "Corrigir Prestação de Contas - Deslocamento "
 Destinatário: Cliente e Favorecido Deslocamento (papel 1021)

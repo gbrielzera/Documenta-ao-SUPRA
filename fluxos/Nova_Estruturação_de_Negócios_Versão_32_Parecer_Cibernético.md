@@ -1,7 +1,7 @@
 # Fluxo: Parecer Cibernético (PARECERCIBER) — versão 32
 Caminho: Fluxos > Nova Estruturação de Negócios Versão 32 Parecer Cibernético
 XML: `XMLs para teste/Nova_Estruturação_de_Negócios_Versão_32_Parecer_Cibernético.xml` | Supravizio 19.1.1 | SubProcessoId 20713 | DesenhoProcessoId 2906 | ProcessoId 79
-Órgão dono: 3000009431 - SETOR DE SUPERVISAO DOS SERVICOS COMPARTILHADOS | Responsável: ADIR CORDEIRO DOS SANTOS FILHO
+Órgão dono: 3000009431 - SETOR DE SUPERVISAO DOS SERVICOS COMPARTILHADOS | Responsável: NOMEDK SOBRENOMEDK DOS SOBRENOMEDK SOBRENOMEDK
 Classe do subprocesso: CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadorResponsavel; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 
 ## Grafo do fluxo
@@ -38,8 +38,8 @@ Responsável: Fila Oportunidade Cyber (papel 1216)
 
 ### [329820] LinkInicial ""
 Config: Codigo=PARECER_CIBER; TipoMensagem=MensagemProcesso
-- Associação de subprocesso: AssociacaoId=778; Nome=BRUNO ROBERTO OLIVEIRA PRADO; FraseAssociacao=Portal de Estruturação de Negócios -> Parecer Cibernético
-- Associação de subprocesso: AssociacaoId=1581; Nome=BRUNO ROBERTO OLIVEIRA PRADO; FraseAssociacao=Alvo: Parecer Cibernético
+- Associação de subprocesso: AssociacaoId=778; Nome=NOMEDT SOBRENOMEDT SOBRENOMEDT SOBRENOMEDT; FraseAssociacao=Portal de Estruturação de Negócios -> Parecer Cibernético
+- Associação de subprocesso: AssociacaoId=1581; Nome=NOMEDT SOBRENOMEDT SOBRENOMEDT SOBRENOMEDT; FraseAssociacao=Alvo: Parecer Cibernético
 
 ### [329821] EventoFinal ""
 

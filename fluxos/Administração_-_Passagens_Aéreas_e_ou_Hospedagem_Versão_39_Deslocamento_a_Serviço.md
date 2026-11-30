@@ -1,7 +1,7 @@
 # Fluxo: Deslocamento a Serviço (DESLOCAMENTO0) — versão 39
 Caminho: Fluxos > Administração - Passagens Aéreas e ou Hospedagem Versão 39 Deslocamento a Serviço
 XML: `XMLs para teste/Administração_-_Passagens_Aéreas_e_ou_Hospedagem_Versão_39_Deslocamento_a_Serviço.xml` | Supravizio 19.1.1 | SubProcessoId 21542 | DesenhoProcessoId 2962 | ProcessoId 103
-Órgão dono: 3000009430 - DIVISAO DE GERENCIAMENTO DOS SERVICOS COMPARTILHADOS | Responsável: ADIR CORDEIRO DOS SANTOS FILHO
+Órgão dono: 3000009430 - DIVISAO DE GERENCIAMENTO DOS SERVICOS COMPARTILHADOS | Responsável: NOMEDK SOBRENOMEDK DOS SOBRENOMEDK SOBRENOMEDK
 Classe do subprocesso: Objetivo=Deslocamento a Serviço; DescricaoCliente=Deslocamento a Serviço; MetodoPriorizacaoId=2; CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadorMacroprocesso; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; ObjetivoPlano=Deslocamento a Serviço; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Deslocamento a Serviço (DESLOCAMENTO)
 
@@ -289,7 +289,7 @@ Config: TipoMensagem=MensagemProcesso
   - OBS44 "A Base TR" [Memo String(900) → CPE_CSC.OBS44]
   - OBJETIVO_VIAGEM "Objetivo / Informações Adicionais:" [TextBox String → CPE_DESLOCAMENTO.OBJETIVO_VIAGEM]
   - SAIDA "Saída dia" [DatePicker DateTime → CPE_DESLOCAMENTO.SAIDA] obrigatório
-- Associação de subprocesso: AssociacaoId=1617; Nome=ADIR CORDEIRO DOS SANTOS FILHO; FraseAssociacao=Chatbot > Deslocamento a Serviço
+- Associação de subprocesso: AssociacaoId=1617; Nome=NOMEDK SOBRENOMEDK DOS SOBRENOMEDK SOBRENOMEDK; FraseAssociacao=Chatbot > Deslocamento a Serviço
 
 ### [369137] FimCancelamento ""
 
@@ -1421,7 +1421,7 @@ else:
     Formulario["VALOR_TOTAL_REFEICAO"].Valor  = valorTotalRefeicoes        
 
     
-#adjusted by: Fernando Cajango Dias
+#adjusted by: Nomert Sobrenomert Sobrenomert
 ```
   - VALOR_REF_INTEGRAL "Valor Refeição Integral" [TextBox String → CPE_DESLOCAMENTO.VALOR_REF_INTEGRAL]
   - DIARIA_COTACAO_REAL "Diária em Real" [TextBox String → CPE_DESLOCAMENTO.DIARIA_COTACAO_REAL] — Coluna=2

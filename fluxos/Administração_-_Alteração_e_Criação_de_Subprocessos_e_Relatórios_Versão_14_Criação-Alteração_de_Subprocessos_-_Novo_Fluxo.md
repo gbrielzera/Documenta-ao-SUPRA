@@ -1,7 +1,7 @@
 # Fluxo: Criação/Alteração de Subprocessos - Novo Fluxo (SUBPROCESSOS) — versão 14
 Caminho: Fluxos > Administração - Alteração e Criação de Subprocessos e Relatórios Versão 14 Criação-Alteração de Subprocessos - Novo Fluxo
 XML: `XMLs para teste/Administração_-_Alteração_e_Criação_de_Subprocessos_e_Relatórios_Versão_14_Criação-Alteração_de_Subprocessos_-_Novo_Fluxo.xml` | Supravizio 19.1.1 | SubProcessoId 21085 | DesenhoProcessoId 2948 | ProcessoId 423
-Órgão dono: 3000009430 - DIVISAO DE GERENCIAMENTO DOS SERVICOS COMPARTILHADOS | Responsável: ADIR CORDEIRO DOS SANTOS FILHO T
+Órgão dono: 3000009430 - DIVISAO DE GERENCIAMENTO DOS SERVICOS COMPARTILHADOS | Responsável: NOMEQB SOBRENOMEQB DOS SOBRENOMEQB SOBRENOMEQB SOBRENOMEQB
 Classe do subprocesso: Objetivo=Criação/Alteração de Subprocessos e Relatórios na Central de Serviços; DescricaoCliente=Criação/Alteração de Subprocessos e Relatórios na Central de Serviços; CriterioChargeBack=Nenhum; RegraAutorizacao=Publico; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; ObjetivoPlano=Criação/Alteração de Subprocessos e Relatórios na Central de Serviços; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Solicitar confecção de relatórios da Central de Serviços (RELATORIOS); Criação de novos subprocessos (SUBPROCESSOS); Solicitar alteração de subprocessos  (ALTERARSUB); Indisponibilidade, falhas ou erros (INDISFALHASOUERROS)
 
@@ -111,7 +111,7 @@ Config: TipoMensagem=MensagemProcesso
   - CSC_DATA_FIM "Data Fim" [DatePicker DateTime → CPE_CSC.CSC_DATA_FIM]
   - DescricaoDetalhada (nativo) obrigatório
   - Justificativa (nativo) "Justificativa: " obrigatório
-- Associação de subprocesso: AssociacaoId=1566; Nome=ADIR CORDEIRO DOS SANTOS FILHO; FraseAssociacao=Entrada de Novas demandas --> Criação/Alteração
+- Associação de subprocesso: AssociacaoId=1566; Nome=NOMEDK SOBRENOMEDK DOS SOBRENOMEDK SOBRENOMEDK; FraseAssociacao=Entrada de Novas demandas --> Criação/Alteração
 
 ### [336149] Tarefa "Indicar o responsável"
 Responsável: Responsável atual (papel 36)
@@ -268,7 +268,7 @@ Qual a categoria da solicitação?" [DropDownList String → CPE_BOOTCAMP.COMBOB
 
 ### [341102] LinkInicial ""
 Config: TipoMensagem=MensagemProcesso
-- Associação de subprocesso: AssociacaoId=1041; Nome=ADIR CORDEIRO DOS SANTOS FILHO; FraseAssociacao=Gestão da Qualidade -> Criação de Subprocesso
+- Associação de subprocesso: AssociacaoId=1041; Nome=NOMEDK SOBRENOMEDK DOS SOBRENOMEDK SOBRENOMEDK; FraseAssociacao=Gestão da Qualidade -> Criação de Subprocesso
 
 ## Papéis usados
 ### papel 631: Cliente e Gerente Posição
@@ -276,7 +276,7 @@ Tipo=Composto
 - composto por: Gerente Posição do Cliente (Script)
 - composto por: Cliente (PessoaOrdemServico)
 ### papel 1452: Gestor Time Desenvolvimento Gesap
-Tipo=RelacaoPessoas | pessoas: LUCAS DA SILVA DURAO OLIVEIRA
+Tipo=RelacaoPessoas | pessoas: NOMEDS DA SOBRENOMEDS SOBRENOMEDS SOBRENOMEDS
 ### papel 36: Responsável atual
 Tipo=PessoaOrdemServico; NomeCampoOcorrencia=Nativo.OrdemServico.Responsável
 **ScriptSelecaoAtores**
@@ -287,7 +287,7 @@ from Venki.Supravizio.Processo.Custom import Ator
 Atores.Adiciona(OrdemServico.Responsavel, "Pessoa identificada como responsável na Ordem de Serviço")
 ```
 ### papel 790: Fila Disec
-Tipo=RelacaoPessoas | pessoas: BRUNO DA SILVA RAMOS, BRUNO DA SILVA RAMOS_ 
+Tipo=RelacaoPessoas | pessoas: NOMEYQ DA SOBRENOMEYQ SOBRENOMEYQ, NOMEYQ DA SOBRENOMEYQ SOBRENOMEYQ_ 
 ### papel 277: Favorecido Cobra
 Tipo=Script
 **ScriptSelecaoAtores**

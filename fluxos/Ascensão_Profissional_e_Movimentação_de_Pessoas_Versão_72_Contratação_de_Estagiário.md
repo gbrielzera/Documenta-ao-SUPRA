@@ -1,7 +1,7 @@
 # Fluxo: Contratação de Estagiário (CONTRAESTAG) — versão 72
 Caminho: Fluxos > Ascensão Profissional e Movimentação de Pessoas Versão 72 Contratação de Estagiário
 XML: `XMLs para teste/Ascensão_Profissional_e_Movimentação_de_Pessoas_Versão_72_Contratação_de_Estagiário.xml` | Supravizio 19.1.1 | SubProcessoId 21387 | DesenhoProcessoId 2960 | ProcessoId 58
-Órgão dono: 3000003210 - DIVISAO DE BENEFICIOS E MOVIMENTACOES DE PESSOAL | Responsável: PALOMA SABINE AMADO ROSA VARGAS
+Órgão dono: 3000003210 - DIVISAO DE BENEFICIOS E MOVIMENTACOES DE PESSOAL | Responsável: NOMEIL SOBRENOMEIL SOBRENOMEIL SOBRENOMEIL SOBRENOMEIL
 Classe do subprocesso: Objetivo=Movimentação de pessoas por Contratação de Estagiário.; DescricaoCliente=Contratação de Estagiário gp; CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadorResponsavel; AcessoTotalAdmin=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; ObjetivoPlano=Movimentação de pessoas por Contratação de Estagiário.; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Contratação de Estagiário (CONTRAESTAG)
 
@@ -138,7 +138,7 @@ Para obter mais detalhes sobre a solicitação e a reprovação, CLIQUE no link 
 Central de Serviços
 
 ### [340186] EventoIntermediarioMensagem "Admissão do estagiário"
-Config: ListaDestinatarios=marcia_neves@bbtecno.com.br;admempregado@bbtecno.com.br;movimentacaopessoal@bbtecno.com.br;jovemaprendiz_estagiario@bbtecno.com.br
+Config: ListaDestinatarios=nomekf.sobrenomekf@bbtecno.com.br;admempregado@bbtecno.com.br;movimentacaopessoal@bbtecno.com.br;jovemaprendiz_estagiario@bbtecno.com.br
 ModeloComunicado: Aviso sobre Contratação de Estagiário
 Corpo do comunicado: Prezado(a),
 Solicitamos a admissão do estagiário abaixo:

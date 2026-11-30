@@ -1,7 +1,7 @@
 # Fluxo: Apoio Psicológico (APOIOPSICOLOGICO) — versão 84
 Caminho: Fluxos > Gestão de Pessoas - Benefícios Versão 84 Apoio Psicológico
 XML: `XMLs para teste/Gestão_de_Pessoas_-_Benefícios_Versão_84_Apoio_Psicológico.xml` | Supravizio 19.1.1 | SubProcessoId 20100 | DesenhoProcessoId 2818 | ProcessoId 105
-Órgão dono: 3000003210 - DIVISAO DE BENEFICIOS E MOVIMENTACOES DE PESSOAL | Responsável: PALOMA SABINE AMADO ROSA
+Órgão dono: 3000003210 - DIVISAO DE BENEFICIOS E MOVIMENTACOES DE PESSOAL | Responsável: NOMEOD SOBRENOMEOD SOBRENOMEOD SOBRENOMEOD
 Classe do subprocesso: CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadorResponsavel; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Cancelar Agendamento Apoio Psicológico (CANCELARPSICO); Agendamento Apoio Psicológico (AGENDAMENTOPSICO)
 
@@ -263,7 +263,7 @@ Formulario["DATA_PARA_CANCELAMENTO"].Visivel=False
 Formulario["DATA_PARA_CANCELAMENTO"].Habilitado=False
 
 Formulario['SIM_NAO1'].Itens = 'Sim;Não'
-Formulario['SIM_NAO2'].Itens = 'Liliane dos Santos;Luiz Henrique'
+Formulario['SIM_NAO2'].Itens = 'Nomeva dos Sobrenomeva;Nomevm Sobrenomevm'
 
 #Formulario['SIM_NAO2'].Habilitado =  False
 #Formulario['SIM_NAO2'].Visivel =  False

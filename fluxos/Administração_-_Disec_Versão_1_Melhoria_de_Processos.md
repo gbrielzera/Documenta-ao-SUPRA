@@ -346,7 +346,7 @@ Tipo=RelacaoOrgaos
 ### papel 758: Gerente de Divisão Disec
 Tipo=RelacaoOrgaos
 ### papel 1490: Gestor de Setor - DISEC
-Tipo=RelacaoPessoas | pessoas: BRUNO ROBERTO OLIVEIRA PRADO
+Tipo=RelacaoPessoas | pessoas: NOMEDT SOBRENOMEDT SOBRENOMEDT SOBRENOMEDT
 
 ## Campos customizados usados (definição global)
 

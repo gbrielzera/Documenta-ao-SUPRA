@@ -116,7 +116,7 @@ python -X utf8 tools/schema_real.py <export>   # export de ALL_TAB_COLUMNS -> ca
 python -X utf8 tools/campos_banco.py <export>  # export de SV_CUSTOM_PROPERTY -> catalogo/campos_banco.tsv e campos_vs_banco.md
 python -X utf8 tools/importar_metadados.py <pasta>  # xlsx de erros, classes e módulos -> catalogo/
 python -X utf8 tools/montar_skill.py           # gera dist/supravizio.skill (skill do Claude) a partir do projeto; mascara e-mails e nomes só no pacote
-python -X utf8 tools/mascarar.py               # OBRIGATÓRIO antes de commitar: mascara senhas/tokens
+python -X utf8 tools/mascarar.py               # OBRIGATÓRIO antes de commitar: mascara senhas/tokens e troca nomes e e-mails pessoais (tools/nomes.py)
 python -X utf8 tools/indexar.py                # recria kb.sqlite (rodar por último)
 ```
 
@@ -135,4 +135,6 @@ de atualizar o projeto, rodar a montagem de novo. `skill-build/` e `dist/` não 
 
 O repositório é privado e não inclui as fontes originais nem `kb.sqlite` (ver `.gitignore`).
 `tools/buscar.py` recria o índice sozinho na primeira busca. Credenciais aparecem como
-`***MASCARADO***`: nunca pedir nem reconstituir os valores.
+`***MASCARADO***`: nunca pedir nem reconstituir os valores. Nomes de pessoas aparecem como fictícios no mesmo formato
+(`NOMEXX SOBRENOMEXX DE SOBRENOMEXX`, `nomexx.sobrenomexx@...`): são só exemplos de formato; em script, usar o nome que o
+usuário informar. Nomes soltos podem restar em nomes de tarefa, campo, papel ou fluxo.

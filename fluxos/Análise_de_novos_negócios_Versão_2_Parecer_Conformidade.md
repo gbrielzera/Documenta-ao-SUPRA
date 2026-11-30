@@ -1,7 +1,7 @@
 # Fluxo: Parecer Conformidade (PARECERDERISCO) — versão 2
 Caminho: Fluxos > Análise de novos negócios Versão 2 Parecer Conformidade
 XML: `XMLs para teste/Análise_de_novos_negócios_Versão_2_Parecer_Conformidade.xml` | Supravizio 19.1.1 | SubProcessoId 20581 | DesenhoProcessoId 2896 | ProcessoId 390
-Órgão dono: 3000009431 - SETOR DE SUPERVISAO DOS SERVICOS COMPARTILHADOS | Responsável: ADIR CORDEIRO DOS SANTOS FILHO
+Órgão dono: 3000009431 - SETOR DE SUPERVISAO DOS SERVICOS COMPARTILHADOS | Responsável: NOMEDK SOBRENOMEDK DOS SOBRENOMEDK SOBRENOMEDK
 Classe do subprocesso: CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadorResponsavel; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Novos negócios (JUSNEGOCIOS)
 
@@ -29,11 +29,11 @@ Responsável: Responsável atual (papel 36)
 ### [328102] LinkInicial ""
 Responsável: Responsável atual (papel 36)
 Config: TipoMensagem=MensagemProcesso
-- Associação de subprocesso: AssociacaoId=777; Nome=BRUNO ROBERTO OLIVEIRA PRADO; FraseAssociacao=Portal de Estruturação de negócios -> Parecer de Risco do Negócio
-- Associação de subprocesso: AssociacaoId=1022; Nome=BRUNO ROBERTO OLIVEIRA PRADO; FraseAssociacao=Assinatura de Novos Contratos e Aditivos -> Parecer Conformidade
-- Associação de subprocesso: AssociacaoId=1272; Nome=BRUNO ROBERTO OLIVEIRA PRADO; FraseAssociacao=Assinatura de Novos Contratos e Aditivos ATA -> Parecer Conformidade
-- Associação de subprocesso: AssociacaoId=1585; Nome=BRUNO ROBERTO OLIVEIRA PRADO; FraseAssociacao=Alvo: Parecer de Risco
-- Associação de subprocesso: AssociacaoId=1586; Nome=BRUNO ROBERTO OLIVEIRA PRADO; FraseAssociacao=Alvo: Parecer de Risco
+- Associação de subprocesso: AssociacaoId=777; Nome=NOMEDT SOBRENOMEDT SOBRENOMEDT SOBRENOMEDT; FraseAssociacao=Portal de Estruturação de negócios -> Parecer de Risco do Negócio
+- Associação de subprocesso: AssociacaoId=1022; Nome=NOMEDT SOBRENOMEDT SOBRENOMEDT SOBRENOMEDT; FraseAssociacao=Assinatura de Novos Contratos e Aditivos -> Parecer Conformidade
+- Associação de subprocesso: AssociacaoId=1272; Nome=NOMEDT SOBRENOMEDT SOBRENOMEDT SOBRENOMEDT; FraseAssociacao=Assinatura de Novos Contratos e Aditivos ATA -> Parecer Conformidade
+- Associação de subprocesso: AssociacaoId=1585; Nome=NOMEDT SOBRENOMEDT SOBRENOMEDT SOBRENOMEDT; FraseAssociacao=Alvo: Parecer de Risco
+- Associação de subprocesso: AssociacaoId=1586; Nome=NOMEDT SOBRENOMEDT SOBRENOMEDT SOBRENOMEDT; FraseAssociacao=Alvo: Parecer de Risco
 
 ### [328103] EventoFinal "Sucesso "
 

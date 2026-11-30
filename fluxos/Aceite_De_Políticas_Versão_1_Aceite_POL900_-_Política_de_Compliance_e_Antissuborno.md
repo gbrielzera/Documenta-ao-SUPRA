@@ -1,7 +1,7 @@
 # Fluxo: Aceite POL900 - Política de Compliance e Antissuborno (ACEITEPOL900) — versão 1
 Caminho: Fluxos > Aceite De Políticas Versão 1 Aceite POL900 - Política de Compliance e Antissuborno
 XML: `XMLs para teste/Aceite_De_Políticas_Versão_1_Aceite_POL900_-_Política_de_Compliance_e_Antissuborno.xml` | Supravizio 19.1.1 | SubProcessoId 16540 | DesenhoProcessoId 2544 | ProcessoId 702
-Órgão dono: 4000001100 - CONSELHO ADMINISTRACAO | Responsável: KENNIA DIAS DE SOUSA
+Órgão dono: 4000001100 - CONSELHO ADMINISTRACAO | Responsável: NOMEGC SOBRENOMEGC DE SOBRENOMEGC
 Classe do subprocesso: Objetivo=Aceite POL900 - Política de Compliance e Antissuborno; DescricaoCliente=Aceite POL900 - Política de Compliance e Antissuborno; CriterioChargeBack=Nenhum; RegraAutorizacao=Publico; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; ObjetivoPlano=Aceite POL 900; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Aceite POL900 - Política de Compliance e Antissuborno (ACEITEPOL900)
 

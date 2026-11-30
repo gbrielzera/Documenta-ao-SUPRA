@@ -1,7 +1,7 @@
 # Fluxo: Solicitação de Declarações (SOLICDECL) — versão 67
 Caminho: Fluxos > Gestão de Pessoas - Serviços Gerais Versão 67 Solicitação de Declarações
 XML: `XMLs para teste/Gestão_de_Pessoas_-_Serviços_Gerais_Versão_67_Solicitação_de_Declarações.xml` | Supravizio 19.1.1 | SubProcessoId 20383 | DesenhoProcessoId 2877 | ProcessoId 113
-Órgão dono: 3000003210 - DIVISAO DE BENEFICIOS E MOVIMENTACOES DE PESSOAL | Responsável: PALOMA SABINE AMADO ROSA VARGAS
+Órgão dono: 3000003210 - DIVISAO DE BENEFICIOS E MOVIMENTACOES DE PESSOAL | Responsável: NOMEIL SOBRENOMEIL SOBRENOMEIL SOBRENOMEIL SOBRENOMEIL
 Classe do subprocesso: Objetivo=Solicitação de Declarações; DescricaoCliente=Solicitação de Declarações; MetodoPriorizacaoId=2; CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadorResponsavel; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Solicitação de Declarações (SOLICDECL)
 
@@ -175,7 +175,7 @@ from Venki.Supravizio.Processo.Custom import Ator
 Atores.Adiciona(OrdemServico.Responsavel, "Pessoa identificada como responsável na Ordem de Serviço")
 ```
 ### papel 807: Gestor Cesec
-Tipo=RelacaoPessoas | pessoas: PATRICIA DA SILVA BARROS
+Tipo=RelacaoPessoas | pessoas: NOMEED DA SOBRENOMEED SOBRENOMEED
 ### papel 544: Cliente e Responsavel Atual
 Tipo=Composto
 - composto por: Cliente (PessoaOrdemServico)

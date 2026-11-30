@@ -64,7 +64,7 @@ Responsável: Cliente (papel 18)
 
 ## Papéis usados
 ### papel 1490: Gestor de Setor - DISEC
-Tipo=RelacaoPessoas | pessoas: BRUNO ROBERTO OLIVEIRA PRADO
+Tipo=RelacaoPessoas | pessoas: NOMEDT SOBRENOMEDT SOBRENOMEDT SOBRENOMEDT
 ### papel 18: Cliente
 Tipo=PessoaOrdemServico; NomeCampoOcorrencia=Nativo.OrdemServico.Cliente
 **ScriptSelecaoAtores**

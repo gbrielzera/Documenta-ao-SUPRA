@@ -1,7 +1,7 @@
 # Fluxo: Atividade 02 Gabriel (SERVDESPACHANTES) — versão 26
 Caminho: Fluxos > Administração - Serviços Gerais Versão 26 Atividade 02 Gabriel
 XML: `XMLs para teste/Administração_-_Serviços_Gerais_Versão_26_Atividade_02_Gabriel.xml` | Supravizio 19.1.1 | SubProcessoId 14755 | DesenhoProcessoId 2296 | ProcessoId 97
-Órgão dono: 3000003150 - DIVISAO DE ENGENHARIA E GESTAO DE ESTABELECIMENTOS | Responsável: DAIANY NEVES ROSA
+Órgão dono: 3000003150 - DIVISAO DE ENGENHARIA E GESTAO DE ESTABELECIMENTOS | Responsável: NOMEAB SOBRENOMEAB SOBRENOMEAB
 Classe do subprocesso: Objetivo=Serviços Despachantes; DescricaoCliente=Serviços Despachantes; CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadorMacroprocesso; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; ObjetivoPlano=Serviços Despachantes; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Arquivamento de Ata (ARQUIVAMENTOATA); Certidões (CERTIDOES); Abertura de Estabelecimento (ABERESTABELECIMENTO); Alteração de Dados Cadastrais (ALTDADOSCADASTRAIS); Encerramento de Estabelecimento (ENCESTABELECIMENTO); Renovação de Alvará de funcionamento (RENOVALVARAESTAB); Renovação de AVCB (RENOVAVCB); Renovação de Licença Ambiental (RENOVLICENAMBIENTAL); Renovação de Vigilância Sanitária (RENOVVIGILANCIASANITARIA)
 

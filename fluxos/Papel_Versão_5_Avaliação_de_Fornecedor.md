@@ -1,7 +1,7 @@
 # Fluxo: Avaliação de Fornecedor (AVALFORNECEDOR) — versão 5
 Caminho: Fluxos > Papel Versão 5 Avaliação de Fornecedor
 XML: `XMLs para teste/Papel_Versão_5_Avaliação_de_Fornecedor.xml` | Supravizio 19.1.1 | SubProcessoId 23674 | DesenhoProcessoId 3130 | ProcessoId 752
-Órgão dono: 3000009430 - DIVISAO DE GERENCIAMENTO DOS SERVICOS COMPARTILHADOS | Responsável: ADIR CORDEIRO DOS SANTOS FILHO
+Órgão dono: 3000009430 - DIVISAO DE GERENCIAMENTO DOS SERVICOS COMPARTILHADOS | Responsável: NOMEDK SOBRENOMEDK DOS SOBRENOMEDK SOBRENOMEDK
 Classe do subprocesso: Objetivo=Avaliação de Fornecedor; DescricaoCliente=Avaliação de Fornecedor; CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadorMacroprocesso; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; ObjetivoPlano=Avaliação de Fornecedor; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Avaliação do Fornecedor - Fiscalização Administrativa (AVALIARFORNECEDOR); Avaliação do Fornecedor - Fiscalização de Serviço (AVALIARFORNECEDORSERV)
 

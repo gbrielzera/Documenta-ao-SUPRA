@@ -1,7 +1,7 @@
 # Fluxo: Auxílio Órtese, Prótese e Recursos para Saúde - Reembolso (AUXPCDRBS) — versão 88
 Caminho: Fluxos > Gestão de Pessoas - Benefícios Versão 88 Auxílio Órtese, Prótese e Recursos para Saúde - Reembolso
 XML: `XMLs para teste/Gestão_de_Pessoas_-_Benefícios_Versão_88_Auxílio_Órtese,_Prótese_e_Recursos_para_Saúde_-_Reembolso.xml` | Supravizio 19.1.1 | SubProcessoId 22221 | DesenhoProcessoId 3036 | ProcessoId 105
-Órgão dono: 3000003210 - DIVISAO DE BENEFICIOS E MOVIMENTACOES DE PESSOAL | Responsável: PALOMA SABINE AMADO ROSA VARGAS
+Órgão dono: 3000003210 - DIVISAO DE BENEFICIOS E MOVIMENTACOES DE PESSOAL | Responsável: NOMEIL SOBRENOMEIL SOBRENOMEIL SOBRENOMEIL SOBRENOMEIL
 Classe do subprocesso: Objetivo=Auxílio Órtese, Prótese e Recursos para Saúde - Reembolso; DescricaoCliente=Auxílio Órtese, Prótese e Recursos para Saúde - Reembolso; CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadorMacroprocesso; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Auxílio de Aparelho Auditivo (APARELHOAUDITIVO)
 

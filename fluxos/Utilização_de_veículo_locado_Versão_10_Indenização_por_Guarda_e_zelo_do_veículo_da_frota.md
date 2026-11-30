@@ -1,7 +1,7 @@
 # Fluxo: Indenização por Guarda e Zelo do Veículo Locado (INDENAGUARD) — versão 10
 Caminho: Fluxos > Utilização de veículo locado Versão 10 Indenização por Guarda e zelo do veículo da frota
 XML: `XMLs para teste/Utilização_de_veículo_locado_Versão_10_Indenização_por_Guarda_e_zelo_do_veículo_da_frota.xml` | Supravizio 19.1.1 | SubProcessoId 20511 | DesenhoProcessoId 2888 | ProcessoId 405
-Órgão dono: 3000009431 - SETOR DE SUPERVISAO DOS SERVICOS COMPARTILHADOS | Responsável: GEORGE DOS SANTOS SILVA
+Órgão dono: 3000009431 - SETOR DE SUPERVISAO DOS SERVICOS COMPARTILHADOS | Responsável: NOMEMR DOS SOBRENOMEMR SOBRENOMEMR
 Classe do subprocesso: DescricaoCliente=Indenização por Guarda e Zelo do Veículo Locado; CriterioChargeBack=Nenhum; RegraAutorizacao=VisivelSolucionadorResponsavel; AcessoTotalAdmin=true; ReaberturaAutoAtendimento=true; VisibilidadeAutoAtendimento=Cliente; PublicarApontamentosAA=Nunca; PermiteVisualizacaoGestorSubNiveis=true
 Serviços: Indenização por guarda e zelo do veículo locado (INDENIZAGUARD)
 
