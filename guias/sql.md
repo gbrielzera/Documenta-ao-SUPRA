@@ -49,14 +49,13 @@ Qualidade, que tem mais campos que a produção (inferência).
   (4.702), E estagiário (1.354), P prestador de serviço (656), G menor aprendiz (488), T temporário (337),
   B cedido Banco do Brasil (256), L funcionários CCLP (214), R terceiro (136), O conselheiro (53),
   D diretor não empregado (20), F diretor empregado (1), e 4 linhas em branco.
-- `PESSOA` (homologação, 2026-11-27; confirmar contagens em produção): `ATIVO` = `'Sim'` (3.282) ou `'Nao'` (5.356);
-  `TIPO_COLABORADOR` = `'Empregado'` (6.932) ou `'Terceiro'` (1.706); `TIPO` = `'Cliente'` (8.432) ou `'Fila'` (206).
-  Três scripts dos fluxos usam `ATIVO = 'S'`, que não casa.
-- Matrícula repetida em `CAD_FUNCIONARIO_V` (homologação): a consulta retornou 1 matrícula repetida; não trate a matrícula
-  como chave única sem conferir.
+- `PESSOA` (produção, 2026-12-03): `ATIVO` = `'Sim'` (3.609) ou `'Nao'` (6.071); `TIPO_COLABORADOR` = `'Empregado'` (7.972) ou
+  `'Terceiro'` (1.708); `TIPO` = `'Cliente'` (9.476) ou `'Fila'` (204). `PESSOA` inclui filas: filtre `TIPO = 'Cliente'` para
+  trazer só pessoas. Três scripts dos fluxos usam `ATIVO = 'S'`, que não casa.
+- Matrícula repetida em `CAD_FUNCIONARIO_V`: **nenhuma** em produção (2026-12-03); em homologação havia 1.
 
 ## Quantidade de linhas
-`PESSOA` 9.646; `CP_PESSOA` 5.648; `ORGAO` 788; `CAD_FUNCIONARIO_V` 13.873 (inclui desligados).
+`PESSOA` 9.680 (2026-12-03); `CP_PESSOA` 5.648; `ORGAO` 788; `CAD_FUNCIONARIO_V` 13.873 (inclui desligados).
 Só parte dos funcionários tem cadastro no Supravizio (5.648 em `CP_PESSOA` contra 13.873 no RH): **uma
 matrícula que existe no RH pode não existir no Supravizio**. Para achar a pessoa de uma OS valide em
 `CP_PESSOA` + `PESSOA.ATIVO`, não só na view do RH.
@@ -119,10 +118,15 @@ Só se conhece o **número de colunas** de cada um; as colunas de todas as 776 t
   (`owner = USER`): `CAD_FUNCIONARIO_V`, `SV_PARAM`, `CIDADE_V`, `ESTADO_V`, `DEPENDENTES_BENEFICIOS_V`, `CRONOGRAMA_DOD`,
   `TB_CUSTOM_*`, `TB_PRIORIZACAO*`, `PS_*` (PeopleSoft), `MTL_*`/`ORG_*` (ERP), `COB_GL_CENTRO`. São de outros schemas,
   acessados por sinônimo ou permissão; por isso a definição de `CAD_FUNCIONARIO_V` não saiu de `all_views`
-  (consulta vazia). **Donos (sinônimos, homologação 2026-11-27):** `XXBBTSGATE` é dono de `CAD_FUNCIONARIO_V` (há também
-  sinônimo apontando para `CAD_FUNCIONARIO_MV`, uma view materializada pelo nome), `CIDADE_V`, `ESTADO_V`,
-  `DEPENDENTES_BENEFICIOS_V`, `SV_PARAM` e `COB_GL_CENTRO`; `CRONOGRAMA_DOD` aparece em `SV_APP_AUX` e em `SV`.
-- Chaves estrangeiras e restrições das tabelas centrais: `catalogo/relacoes_centrais.tsv`.
+  (consulta vazia). **Donos (sinônimos, produção 2026-12-03):** `XXBBTSGATE` é dono de `CAD_FUNCIONARIO_V`, `CIDADE_V`, `ESTADO_V`,
+  `DEPENDENTES_BENEFICIOS_V`, `SV_PARAM` e `COB_GL_CENTRO`; `CRONOGRAMA_DOD` aparece em `SV_APP_AUX` e em `SV`. Em
+  homologação `CAD_FUNCIONARIO_V` também tem sinônimo para `CAD_FUNCIONARIO_MV`.
+- **Conexões externas** (`SV_DB_CONNECTION`, produção 2026-12-03): a consulta não retornou nenhuma linha. Não sugira
+  `DB.ExecuteDataTable(sql, "NOME_CONEXAO")` sem confirmar que a conexão existe.
+- Chaves estrangeiras e restrições das tabelas centrais (produção, 2026-12-03): `catalogo/relacoes_centrais.tsv`. Os nomes
+  das restrições diferem dos de homologação.
+- Produção, 2026-12-03: `CPE_PESSOAS` ganhou `TECNICO_LISTA`, `CPE_CONTRATOS02` ganhou `OPCAO_DE_CONFIRMACAO2` e `CPE_CSC`
+  tem 32 colunas `PEC_*` (31 no schema de outubro). Há 1.499 serviços ativos e 125 grupos de trabalho ativos.
 - **Homologação difere da produção** (tabelas, campos, motivos de ANS): `catalogo/homolog_vs_producao.md`,
   `catalogo/campos_homolog.tsv`, `catalogo/schema_homolog.tsv`.
 

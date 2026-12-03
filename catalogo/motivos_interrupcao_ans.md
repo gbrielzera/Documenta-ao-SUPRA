@@ -1,12 +1,13 @@
 # Motivos de interrupção do ANS (produção)
 
-Fonte: consulta do usuário em produção, 2026-10-28. [banco] São 20 motivos, com `COMENTARIO_OBRIGATORIO` e `TEMPO_MAXIMO` (horas, presumido; vazio = sem limite).
+Fonte: consulta do usuário em produção, 2026-12-03. [banco] São 21 motivos, com `COMENTARIO_OBRIGATORIO` e `TEMPO_MAXIMO`
+(horas, presumido; vazio = sem limite). Desde 2026-10-28 mudaram dois limites (os dois motivos de interveniente passaram a ter 2880): confirme se o limite importar.
 
 | Motivo | Comentário obrigatório | Tempo máximo |
 |---|---|---|
-| Aguando data de pagamento (grafia original) | Não | - |
+| Aguando data de pagamento | Não | - |
 | Aguardando Aprovação Gerencial | Não | - |
-| Aguardando Ação de Interveniente Interno | Não | - |
+| Aguardando Ação de Interveniente Interno | Não | 2880 |
 | Aguardando Ação do Cliente Interno | Não | 48 |
 | Aguardando COJUR | Sim | 800 |
 | Aguardando Fim Subprocesso associado | Não | - |
@@ -15,7 +16,7 @@ Fonte: consulta do usuário em produção, 2026-10-28. [banco] São 20 motivos, 
 | Aguardando aprovação | Não | - |
 | Aguardando atendimento do cliente | Não | - |
 | Aguardando atendimento do fornecedor | Não | - |
-| Aguardando ação de intervenientes externos | Não | - |
+| Aguardando ação de intervenientes externos | Não | 2880 |
 | Aguardando desbloqueio | Não | - |
 | Aguardando finalização do recurso | Não | - |
 | Aguardando organização documental | Sim | 12 |
@@ -26,7 +27,7 @@ Fonte: consulta do usuário em produção, 2026-10-28. [banco] São 20 motivos, 
 | Aguardar retorno de férias | Não | - |
 | Tempo de espera do comprovante | Não | 144 |
 
-Só três motivos têm limite. Ao interromper o ANS por script ou tela, o motivo deve existir nesta lista.
+Com limite: 6 motivos. Ao interromper o ANS por script ou tela, o motivo deve existir nesta lista.
 
 ## Homologação (2026-11-27): 28 motivos
 A configuração difere da produção (ex.: limites diferentes). Confira o ambiente antes de usar.

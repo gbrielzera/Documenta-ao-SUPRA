@@ -12,7 +12,7 @@ vale `campos_banco.tsv` e `schema_real.tsv`; em homologação, `campos_homolog.t
 | Campos customizados | 4412 | 3451 |
 | Fluxos cadastrados | 1519 | 813 |
 | OS nos últimos 12 meses | 26139 | 225056 |
-| Motivos de interrupção de ANS | 28 | 20 |
+| Motivos de interrupção de ANS | 28 | 21 |
 
 ## Campos: mesmo nome em tabela diferente (5)
 | classe.campo | produção | homologação |

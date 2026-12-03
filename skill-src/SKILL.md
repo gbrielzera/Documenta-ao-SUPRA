@@ -46,7 +46,7 @@ em `references/catalogo/` ou `buscar` com o nome.
   confira cada método em `references/guias/api_scripts.md`; ache o nome do campo e sua tabela com
   `grep -P "\tNOME\t" references/catalogo/campos_banco.tsv`; se precisar de prova de uso real, `buscar ... -t fluxo,catalogo`.
 - **Papel ou aprovador**: `references/catalogo/papeis_scripts.md` (scripts de Seleção de Atores) e
-  `references/catalogo/cadastros_apoio.md` (papéis, grupos e serviços; dados de homologação).
+  `references/catalogo/cadastros_apoio.md` (papéis, grupos e serviços de produção).
 - **Homologação**: o banco dela difere do de produção; use `campos_homolog.tsv`, `schema_homolog.tsv` e `homolog_vs_producao.md`.
 - **SQL**: leia `references/guias/sql.md` antes (regras de desempenho, índices, valores de domínio, consultas prontas).
   Colunas reais de produção: `grep -P "^TABELA\t" references/catalogo/schema_real.tsv` (776 tabelas, 2026-10-26); `dicionario_dll.tsv` e

@@ -157,7 +157,7 @@ ajusta o passo a passo.
 ## Prioridade média
 
 ### 5. Cadastros de apoio ao desenho (5 consultas curtas)
-- [ ] **Por que:** com os papéis, serviços, grupos, modelos de comunicado e jobs que já existem, o chat sugere o que reaproveitar
+- [x] **Entregue em produção em 2026-12-03.** **Por que:** com os papéis, serviços, grupos, modelos de comunicado e jobs que já existem, o chat sugere o que reaproveitar
   em vez de inventar novos.
 - **Como fazer:** execute **uma por vez** em produção; salve um arquivo por consulta (`apoio_papeis.txt`, `apoio_servicos.txt`,
   `apoio_grupos.txt`, `apoio_modelos.txt`, `apoio_jobs.txt`):
@@ -173,7 +173,7 @@ ajusta o passo a passo.
 - **Cuidado:** nomes de papéis e grupos (como "Fila CSC - Pagamentos") são aceitáveis; se vier nome de pessoa, apague.
 
 ### 13. Conexões externas cadastradas (só os nomes)
-- [ ] **Por que:** `DB.ExecuteDataTable(sql, "NOME_CONEXAO")` consulta outras bases pelo nome cadastrado; saber os nomes evita
+- [x] **Entregue em 2026-12-03: nenhuma conexão cadastrada em produção.** **Por que:** `DB.ExecuteDataTable(sql, "NOME_CONEXAO")` consulta outras bases pelo nome cadastrado; saber os nomes evita
   script errado.
 - **Como fazer:** em produção:
   ```sql
@@ -284,10 +284,11 @@ ajusta o passo a passo.
 | Data | Item | O que foi incorporado |
 |---|---|---|
 | 2026-10-25 | 12 (parcial) | Material do Felipe: aulas por tema, padrões de erro de script, imports, regras de aprovação e ANS/ANO |
-| 2026-10-28 | 1, 2, 11, 14, 4 (parcial) | Schema completo de produção (776 tabelas); mapa de fluxos por volume (`catalogo/fluxos_producao.*`); versão 19.1.1; motivos de interrupção do ANS; prints do Object Browser (OrdemServico, Utils, QueryString, PowerShell, WebService, Formulario) em `catalogo/api_19_object_browser.md` |
+| 2026-10-28 | 1, 2, 11, 14, 4 (parcial) | Schema completo de produção (776 tabelas); mapa de fluxos por volume (`catalogo/fluxos_producao.*`); versão 19.1.1; motivos de interrupção do ANS (21); prints do Object Browser (OrdemServico, Utils, QueryString, PowerShell, WebService, Formulario) em `catalogo/api_19_object_browser.md` |
 | 2026-11-19 | 6 (parcial) | 11 XMLs de produção resumidos em `fluxos/` (87 fluxos no total); cobertura das OS de 21,6% para 53,4%; nomes de pessoas tirados dos títulos |
 | 2026-11-26 | 4 (parcial) | Teste `dir()` em 5 tipos de script: `Utils` completo confirmado; variáveis até a letra C (`Atividade` em Início e Fim; `AvancaProximaAtividade` só em Início); comentário corta em 1.000 caracteres |
 | 2026-11-26 | 4 | Variáveis e tipos de 5 tipos de script confirmados por teste em Qualidade (`guias/scripts.md`) |
 | 2026-11-26 | 4 | Variáveis do Volta e da Fórmula do desvio; edição de XML importada com sucesso |
 | 2026-11-26 | 3 e 4 (parcial) | Diagnóstico do ambiente de scripts: módulos Python, referências .NET, bibliotecas, membros em tempo de execução, versão do Oracle (`catalogo/runtime_19.md`) |
 | 2026-11-27 | 6, 2, 14, 16, 5, 9 (homologação) | 11 XMLs (98 fluxos; cobertura 65,6%); em homologação: schema, campos, fluxos, motivos, valores de PESSOA, donos de objetos, chaves, matrícula repetida, cadastros de apoio e scripts de papéis |
+| 2026-12-03 | 5 (parcial), 9 (parcial), 14 | Produção: serviços, grupos, modelos, jobs, chaves centrais, colunas de 6 tabelas, motivos de ANS (2 limites novos). Parte I entregue depois: valores de PESSOA, conexões (nenhuma), donos e matrícula (0 repetidas) e papéis (982) |

@@ -27,6 +27,11 @@ Schema, mapa de campos, mapa de fluxos, motivos de ANS, consultas 1, 2, 3, 4 e 6
 serviços, grupos, modelos, jobs) e scripts dos papéis. Resultados em `catalogo/*homolog*`, `catalogo/relacoes_centrais.tsv`,
 `catalogo/cadastros_apoio.md`, `catalogo/papeis_scripts.md` e `guias/sql.md`. **Falta repetir em produção.**
 
+## Já feitas (produção, 2026-12-03)
+Serviços, grupos de trabalho, modelos de comunicado, jobs, chaves estrangeiras centrais, colunas de 6 tabelas `CPE_*`,
+contagem de `PEC_*`, motivos de ANS, valores de `PESSOA`, conexões externas (nenhuma), donos dos objetos externos e
+matrícula repetida (nenhuma). Papéis (982) também entregues. **Ainda faltam em produção:** os scripts dos papéis e o mapa de campos.
+
 ## Pendentes, por prioridade
 
 ### 1. Valores de código de PESSOA (a consulta rodou sem resultado colado)
