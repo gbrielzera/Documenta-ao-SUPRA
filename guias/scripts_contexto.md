@@ -4,73 +4,74 @@ Caminho: Guias > Scripts > Contexto por tipo
 Gerado por tools/guias.py a partir dos scripts distintos de todos os XMLs. Os números são a quantidade de scripts distintos que usam o identificador: é evidência de uso real, não a API completa. A documentação oficial cobre pouco destes objetos; quando houver página, ela está indicada em guias/scripts.md.
 
 ## Membros mais usados por objeto
-- **OrdemServico**: GetCustom (206), Numero (185), Servico (115), ResponsavelId (105), Salva (72), SetCustom (61), Id (52), AdicionaComentario (47), Cliente (40), Favorecido (38), PossuiAprovacao (38), Carrega (35), ClienteId (32), Nova (29), PossuiItem (25), Atividade (22), AdicionaLinhaRegistro (20), ObtemItem (19), ObtemMotivoReprovacao (17), ModificaCampoFormularioVisivel (15), Assunto (14), ModificaCampoFormularioHabilitado (13), IniciaSubProcesso (11), ObtemMotivoGateway (11), Responsavel (8), DescricaoDetalhada (7), DataHoraCriacao (7), MotivoCancelamento (6), Justificativa (5), ServicoId (5), CancelaAprovacao (4), NumeroSistema (4), ItensAnexados (3), ClasseSubProcesso (3), ObtemAssociadasComoAlvo (2), DesenhoProcesso (2), OcorrenciaPrincipalId (2), SubProcesso (2), AvancaAtividade (1), FinalizadorId (1)
-- **Formulario["CAMPO"]**: Valor (307), Habilitado (263), Visivel (262), Itens (90)
-- **DB**: ExecuteDataTable (544), ExecuteScalar (87), ExecuteNonQuery (38)
-- **Pessoa**: Carrega (171)
-- **Utils**: ExecuteDataTable (98), LogError (24), ExecuteScalar (24), LogInformation (20), LogInfo (3), IF (1)
+- **OrdemServico**: GetCustom (206), Numero (185), Servico (115), ResponsavelId (105), Salva (72), SetCustom (61), Id (52), AdicionaComentario (47), Cliente (40), Favorecido (38), PossuiAprovacao (38), Carrega (35), ClienteId (32), Nova (29), PossuiItem (25), Atividade (22), AdicionaLinhaRegistro (20), ObtemItem (19), ObtemMotivoReprovacao (17), ModificaCampoFormularioHabilitado (15), ModificaCampoFormularioVisivel (15), Assunto (14), IniciaSubProcesso (11), ObtemMotivoGateway (11), Responsavel (8), DescricaoDetalhada (7), DataHoraCriacao (7), MotivoCancelamento (6), Justificativa (5), ServicoId (5), CancelaAprovacao (4), NumeroSistema (4), ItensAnexados (3), ClasseSubProcesso (3), ObtemAssociadasComoAlvo (2), DesenhoProcesso (2), OcorrenciaPrincipalId (2), SubProcesso (2), AvancaAtividade (1), FinalizadorId (1)
+- **Formulario["CAMPO"]**: Valor (310), Visivel (265), Habilitado (264), Itens (91)
+- **DB**: ExecuteDataTable (558), ExecuteScalar (87), ExecuteNonQuery (38)
+- **Pessoa**: Carrega (172)
+- **Utils**: ExecuteDataTable (98), LogError (25), ExecuteScalar (24), LogInformation (20), LogInfo (3), IF (1)
 - **FormularioRegistro["COLUNA"]**: Valor (61), Habilitado (32), Itens (16), Visivel (13), Valoragencias (1)
 - **Mensagem**: Complemento (42), Assunto (29), Destinatarios (20), Corpo (7), Remetente (2)
 - **Formulario**: ExibeMensagem (78), Controles (12)
 - **Servico**: Carrega (54)
-- **Atores**: Adiciona (51), Add (1)
+- **Atores**: Adiciona (52), Add (1)
 - **Criticas**: AdicionaPendencia (49), AdicionaAviso (1)
-- **Controle**: Valor (32), Habilitado (2), Visivel (2)
+- **Controle**: Valor (32), Visivel (2), Habilitado (2)
 - **Orgao**: Carrega (27)
 - **Ocorrencia**: Salva (1), Carrega (1)
 
-## LookupScript — 382 scripts distintos
+## LookupScript — 394 scripts distintos
 Onde: campo customizado (DropDownList/SearchList/DataGrid): script de recuperação de opções; preenche `Itens`
-Identificadores de contexto: Itens (359), DB (307), OrdemServico (41), Pessoa (14)
+Identificadores de contexto: Itens (371), DB (319), OrdemServico (41), Pessoa (14)
 Exemplo (de Aceite_De_Políticas_Versão_1_Aceite_POL900_-_Política_de_Compliance_e_Antissuborno):
 ```python
 Itens = DB.ExecuteDataTable("SELECT ID_CIDADE FROM CIDADE_V")
 ```
 Exemplo (de Aceite_De_Políticas_Versão_1_Aceite_POL900_-_Política_de_Compliance_e_Antissuborno):
 ```python
-Itens = DB.ExecuteDataTable("SELECT to_char(pr.id_criterio) as id_criterio, pr.item, pr.pontuacao, pr.peso FROM tb_priorizacao pr where pr.descricao = 'IMAGEM'")
+Itens = DB.ExecuteDataTable(" SELECT to_char(pr.id_criterio) as id_criterio, pr.item_mensurado FROM tb_priorizacao_v2 pr where pr.categoria = 'INTERVENIENTES' ")
 ```
 Exemplo (de Aceite_De_Políticas_Versão_1_Aceite_POL900_-_Política_de_Compliance_e_Antissuborno):
 ```python
-Itens = DB.ExecuteDataTable("SELECT DISTINCT(STATE) as UF FROM ps_BBTS_ETAPA_CON2") #where BBTS_VAGA = '" + FormularioRegistro["CARGO"].Valor + "'")
+Itens = DB.ExecuteDataTable("SELECT cnpj, cnpj || '/' || trim(nome) fornecedor FROM VW_BBTS_PO_CADASTRO_FORNEC WHERE ATIVO = 'A' and tipo_contribuinte <> 'FUNCIONARIO' order by nome")
 
-#Itens = DB.ExecuteDataTable("select ID_ESTADO, DESCRICAO from ESTADO_V where ID_PAIS = 'BRA'")
-#FormularioRegistro["NUM_NOTA_FISCAL"].Itens
+#Itens = DB.ExecuteDataTable("Select 'Faltam permissões para VW_BBTS_PO_CADASTRO_FORNEC' teste from dual")
 ```
 
-## ScriptModificado — 335 scripts distintos
+## ScriptModificado — 337 scripts distintos
 Onde: campo de formulário: executa quando o valor do campo muda (formulário dinâmico)
-Identificadores de contexto: Formulario (233), OrdemServico (83), FormularioRegistro (66), Pessoa (57), Utils (46), DB (37), Controle (28), Orgao (11), OleDbDataAdapter (10), OleDbConnection (10), Culture (10), Texto (10), DayOfWeek (9)
+Identificadores de contexto: Formulario (235), OrdemServico (83), FormularioRegistro (66), Pessoa (57), Utils (46), DB (38), Controle (28), Orgao (11), OleDbDataAdapter (10), OleDbConnection (10), Texto (10), Culture (10), DayOfWeek (9)
 Exemplo (de Administração_-_Passagens_Aéreas_e_ou_Hospedagem_Versão_39_Deslocamento_a_Serviço):
 ```python
 #OrdemServico.SetCustom("SCR", Formulario["SCR_PRESTADOR"].Valor)
 ```
-Exemplo (de Gestão_de_Pessoas_-_Benefícios_Versão_93_Reembolso):
+Exemplo (de Comunicação_de_Acidente_de_Trabalho_-_CAT_Versão_1_Comunicação_de_Acidente_de_Trabalho_-_CAT):
 ```python
-if FormularioRegistro['TIPO'].Valor == 'Medicamentos que atuam como agentes Metabólicos Increnoativos: Ozempic, Mounjaro, entre outros, vide NI103':
-    FormularioRegistro['QUANTIDADE'].Habilitado = True
-else:
-    FormularioRegistro['QUANTIDADE'].Habilitado = False
+if Formulario["REG_POLICIAL"].Valor == "Sim":
+    Formulario["REG_POL"].Visivel = True
+    Formulario["REG_POL"].Habilitado = True
+elif Formulario["REG_POLICIAL"].Valor == "Não":
+    Formulario["REG_POL"].Visivel = False
+    Formulario["REG_POL"].Habilitado = False
 ```
-Exemplo (de Administração_-_Contratos_Versão_44_Inserir_Documentos_Contratuais_no_Sisccon):
+Exemplo (de Administração_-_Contratos_Versão_44_Solicitar_reserva_de_DGCOs):
 ```python
 from Venki.Supravizio.Recurso.Custom import Pessoa
-if Formulario['FISICA_JUDIRICA'].Valor == "Pessoa Jurídica":
-    Formulario['CSC_CPF'].Habilitado = False
+if Formulario['JURIDICA_FISICA'].Valor == "Pessoa Jurídica":
     Formulario['CSC_CPF'].Visivel = False
-    Formulario['CNPJ'].Habilitado = True
+    Formulario['CSC_CPF'].Habilitado = False
     Formulario['CNPJ'].Visivel = True
+    Formulario['CNPJ'].Habilitado = True
 
-if Formulario['FISICA_JUDIRICA'].Valor != "Pessoa Jurídica":
-    Formulario['CSC_CPF'].Habilitado = True
+if Formulario['JURIDICA_FISICA'].Valor == "Pessoa Física":
     Formulario['CSC_CPF'].Visivel = True
-    Formulario['CNPJ'].Habilitado = False
+    Formulario['CSC_CPF'].Habilitado = True
     Formulario['CNPJ'].Visivel = False
+    Formulario['CNPJ'].Habilitado = False
 ```
 
-## ScriptFormCarregado — 183 scripts distintos
+## ScriptFormCarregado — 184 scripts distintos
 Onde: atividade: executa ao carregar o formulário da atividade
-Identificadores de contexto: Formulario (172), OrdemServico (73), Pessoa (27), Utils (16), DB (13), Texto (9), Contrato (7), Fornecedor (7), PreencherCampoPessoa (5), SqlTexto (5), Servico (5), Empresa (4), PrecifObtemCronogramaAtividade (4)
+Identificadores de contexto: Formulario (173), OrdemServico (73), Pessoa (27), Utils (16), DB (13), Texto (9), Contrato (7), Fornecedor (7), SqlTexto (5), PreencherCampoPessoa (5), Servico (5), Empresa (4), PrecifObtemCronogramaAtividade (4)
 Exemplo (de Comunicação_de_Acidente_de_Trabalho_-_CAT_Versão_1_Comunicação_de_Acidente_de_Trabalho_-_CAT):
 ```python
 OrdemServico.ModificaCampoFormularioVisivel('REG_POL1', False)
@@ -100,9 +101,9 @@ Formulario['UOR'].Visivel = True
 Formulario['UOR'].Habilitado = True
 ```
 
-## ScriptInicio — 159 scripts distintos
+## ScriptInicio — 161 scripts distintos
 Onde: atividade: executa quando a atividade inicia (evento Inicialização)
-Identificadores de contexto: OrdemServico (143), DB (85), AvancaProximaAtividade (61), MediaTypeWithQualityHeaderValue (58), AuthenticationHeaderValue (58), HttpClient (58), JsonConvert (58), StringContent (56), ServicePointManager (53), SecurityProtocolType (53), Query (40), Pessoa (23), Utils (16), Orgao (10), Contrato (9), URL_OS_SALVAR (7), Atividade (7), Fornecedor (6), Processo (6), Formulario (5), Texto (4), RegistrarLog (3), LimparGridSubprocesso (3), ValorLinha (3), Pesquisa (3)
+Identificadores de contexto: OrdemServico (145), DB (85), AvancaProximaAtividade (61), JsonConvert (58), HttpClient (58), MediaTypeWithQualityHeaderValue (58), AuthenticationHeaderValue (58), StringContent (56), ServicePointManager (53), SecurityProtocolType (53), Query (40), Pessoa (23), Utils (16), Orgao (10), Contrato (9), URL_OS_SALVAR (7), Atividade (7), Fornecedor (6), Processo (6), Formulario (5), Texto (4)
 Exemplo (de Financeiro_-_Faturamento_de_Clientes_Versão_20_Faturamento_de_Clientes_-_Emissão_de_Notas_Fiscais):
 ```python
 OrdemServico.ModificaCampoFormularioVisivel('NUM_DOCU', True)
@@ -123,10 +124,10 @@ OrdemServico.SetCustom('JURIDICA_FISICA', 'Pessoa Jurídica')
 AvancaProximaAtividade = True
 ```
 
-## Source — 122 scripts distintos
+## Source — 123 scripts distintos
 Onde: módulo da Biblioteca de Scripts (funções reutilizáveis; fonte em catalogo/biblioteca/)
-Identificadores de contexto: DB (85), OrdemServico (61), Pessoa (53), Servico (52), JsonConvert (50), Utils (37), HttpClient (33), MediaTypeWithQualityHeaderValue (31), JArray (29), JValue (28), Tecnico (28), FASE (27), AuthenticationHeaderValue (26), ITERACAO (22), JObject (21), NUMERO_OC (17), ID_OCORRENCIA (13), StringContent (13), Dictionary (13), File (13), NormalizationForm (9), Erro (7), ESFORCO_PREVISTO_INICIO (6), DATA_PREVISTA_INICIO (6), DATA_PREVISTA_FIM (6)
-Exemplo (de Financeiro_-_Serviços_Gerais_Versão_38_Comprovantes_de_Valores_Pagos_a_Fornecedores Gabriel):
+Identificadores de contexto: DB (86), OrdemServico (62), Pessoa (54), Servico (53), JsonConvert (51), Utils (37), HttpClient (33), MediaTypeWithQualityHeaderValue (31), JArray (29), JValue (28), Tecnico (28), FASE (27), AuthenticationHeaderValue (26), ITERACAO (22), JObject (21), NUMERO_OC (17), ID_OCORRENCIA (13), StringContent (13), File (13), Dictionary (13), NormalizationForm (9), Erro (7), ESFORCO_PREVISTO_INICIO (6), DATA_PREVISTA_INICIO (6), DATA_PREVISTA_FIM (6)
+Exemplo (de Base_de_Informações_Técnicas_Versão_31_Solicitação_de_Impressão_de_Peça_3D):
 ```python
 def isHoliday(day):
     holidays = DB.ExecuteDataTable("select data from feriado ")
@@ -135,7 +136,7 @@ def isHoliday(day):
             return True
     return False
 ```
-Exemplo (de Financeiro_-_Serviços_Gerais_Versão_38_Comprovantes_de_Valores_Pagos_a_Fornecedores Gabriel):
+Exemplo (de Base_de_Informações_Técnicas_Versão_31_Solicitação_de_Impressão_de_Peça_3D):
 ```python
 def cronograma_dod_aloceventual(NUMERO_OC, FASE, ITERACAO, DATA_INICIO_REAL):
 
@@ -149,7 +150,7 @@ def cronograma_dod_aloceventual(NUMERO_OC, FASE, ITERACAO, DATA_INICIO_REAL):
     
     DB.ExecuteNonQuery(presistencia)
 ```
-Exemplo (de Financeiro_-_Serviços_Gerais_Versão_38_Comprovantes_de_Valores_Pagos_a_Fornecedores Gabriel):
+Exemplo (de Base_de_Informações_Técnicas_Versão_31_Solicitação_de_Impressão_de_Peça_3D):
 ```python
 def cronograma_dod_realiza_sub(ID_OCORRENCIA, FASE, ITERACAO, ESFORCO_REAL):
     
@@ -184,7 +185,7 @@ OrdemServico.Servico.Sigla == "REGNFCDGCOMERSERSMO"
 
 ## ScriptEvento — 78 scripts distintos
 Onde: evento intermediário de mensagem: ajusta a `Mensagem` antes do envio
-Identificadores de contexto: OrdemServico (75), Mensagem (60), MediaTypeWithQualityHeaderValue (27), ServicePointManager (27), URL_ALERTA (27), AuthenticationHeaderValue (27), JsonConvert (27), HttpClient (27), SecurityProtocolType (27), StringContent (27), DB (18), Pessoa (12), Solicitante (11), MM (8), Fornecedor (7), Utils (7), Reembolso (7), TipoSolicitacao (7), Contrato (6), DataMesReferencia (5), DATA_PAGAMENTOdd (5), Dependente (5), ValorInformado (5), DEP_FAVORECIDO_COBRA (5), Processo (4)
+Identificadores de contexto: OrdemServico (75), Mensagem (60), MediaTypeWithQualityHeaderValue (27), ServicePointManager (27), SecurityProtocolType (27), JsonConvert (27), HttpClient (27), URL_ALERTA (27), StringContent (27), AuthenticationHeaderValue (27), DB (18), Pessoa (12), Solicitante (11), MM (8), Fornecedor (7), Utils (7), TipoSolicitacao (7), Reembolso (7), Contrato (6), DEP_FAVORECIDO_COBRA (5), DATA_PAGAMENTOdd (5), DataMesReferencia (5), Dependente (5), ValorInformado (5), Processo (4)
 Exemplo (de Suprimentos_-_Contratos_Versão_27_Registro_de_Notas_Fiscais_de_Fornecedores):
 ```python
 Mensagem.Complemento1 = OrdemServico.ObtemMotivoGateway("INSBAS")
@@ -205,7 +206,7 @@ Mensagem.Complemento1 = "Prezados, " + OrdemServico.Cliente.Nome +"<br><Br>Gosta
 
 ## ScriptFim — 73 scripts distintos
 Onde: atividade: executa quando a atividade termina
-Identificadores de contexto: OrdemServico (66), DB (52), MediaTypeWithQualityHeaderValue (48), AuthenticationHeaderValue (48), JsonConvert (48), HttpClient (48), StringContent (48), ServicePointManager (46), SecurityProtocolType (46), Processo (6), Pessoa (5), Pesquisa (3), Fornecedor (2), Atividade (2)
+Identificadores de contexto: OrdemServico (66), DB (52), MediaTypeWithQualityHeaderValue (48), JsonConvert (48), HttpClient (48), StringContent (48), AuthenticationHeaderValue (48), ServicePointManager (46), SecurityProtocolType (46), Processo (6), Pessoa (5), Pesquisa (3), Fornecedor (2), Atividade (2)
 Exemplo (de Gestão_de_Pessoas_-_Serviços_Gerais_Versão_68_Indenização_por_Lotação_em_Base_Destacada):
 ```python
 OrdemServico.Servico.Sigla = 'IDENIZACAO'
@@ -224,9 +225,9 @@ OrdemServico.ModificaCampoFormularioHabilitado('CSC_CPF', False)
 OrdemServico.ModificaCampoFormularioHabilitado('CNPJ', False)
 ```
 
-## ScriptSelecaoAtores — 52 scripts distintos
+## ScriptSelecaoAtores — 53 scripts distintos
 Onde: papel customizado por script: adiciona pessoas em `Atores`
-Identificadores de contexto: Atores (52), Ator (52), OrdemServico (49), Pessoa (43), DB (17), Orgao (6), Utils (6)
+Identificadores de contexto: Atores (53), Ator (53), OrdemServico (50), Pessoa (44), DB (17), Utils (7), Orgao (6), Aprovador (2)
 Exemplo (de Comunicação_de_Acidente_de_Trabalho_-_CAT_Versão_1_Comunicação_de_Acidente_de_Trabalho_-_CAT):
 ```python
 from Venki.Supravizio.Processo.Custom import Ator
@@ -266,7 +267,7 @@ OrdemServico["CSC_ACESSO_SISBB"]!=True and OrdemServico["CSC_ACESSO_VPN"]!=True 
 
 ## ScriptValidacao — 50 scripts distintos
 Onde: atividade: valida antes de avançar; pendências impedem a transição
-Identificadores de contexto: OrdemServico (47), Criticas (43), DB (16), Pessoa (6), Utils (6), Atividade (3), Evento (2)
+Identificadores de contexto: OrdemServico (47), Criticas (43), DB (16), Utils (6), Pessoa (6), Atividade (3), Evento (2)
 Exemplo (de Ascensão_Profissional_e_Movimentação_de_Pessoas_Versão_69_Contratação_de_Estagiário):
 ```python
 if OrdemServico.GetCustom("ENTREGA_DOCUMENTO") == "Parcial" :
@@ -328,7 +329,7 @@ OrdemServico["FUNCAO_DESLOCAMENTO"] != "GERENTE EXECUTIVO" and OrdemServico["RET
 
 ## ScriptConfirmado — 7 scripts distintos
 Onde: campo/registro de formulário: executa ao confirmar a edição
-Identificadores de contexto: Formulario (5), Cancela (4), OrdemServico (4), FormularioRegistro (3), Utils (3), Registro (2)
+Identificadores de contexto: Formulario (5), Cancela (4), OrdemServico (4), Utils (3), FormularioRegistro (3), Registro (2)
 Exemplo (de Gestão_de_Pessoas_-_Trabalhador_Temporário_Versão_17_Cadastro_de_Trabalhador_Temporário-_Posto_de_Serviço_(ERP_e-ou_Peoplesoft)):
 ```python
 #Formulario.ExibeMensagem(Formulario['CSC_TRABALHADOR_TEMPORARIO'].Valor.ToString()+'sdfsdfs')

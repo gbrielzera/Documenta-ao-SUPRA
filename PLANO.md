@@ -292,3 +292,4 @@ ajusta o passo a passo.
 | 2026-11-26 | 3 e 4 (parcial) | Diagnóstico do ambiente de scripts: módulos Python, referências .NET, bibliotecas, membros em tempo de execução, versão do Oracle (`catalogo/runtime_19.md`) |
 | 2026-11-27 | 6, 2, 14, 16, 5, 9 (homologação) | 11 XMLs (98 fluxos; cobertura 65,6%); em homologação: schema, campos, fluxos, motivos, valores de PESSOA, donos de objetos, chaves, matrícula repetida, cadastros de apoio e scripts de papéis |
 | 2026-12-03 | 5 (parcial), 9 (parcial), 14 | Produção: serviços, grupos, modelos, jobs, chaves centrais, colunas de 6 tabelas, motivos de ANS (2 limites novos). Parte I entregue depois: valores de PESSOA, conexões (nenhuma), donos e matrícula (0 repetidas) e papéis (982) |
+| 2026-12-03 | 6 (parcial) | XML da Solicitação de Impressão de Peça 3D (SIP3D v31) resumido; correção testada com sucesso; caso em `guias/exemplo_impressao_3d.md` |

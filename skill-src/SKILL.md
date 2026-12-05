@@ -53,6 +53,7 @@ em `references/catalogo/` ou `buscar` com o nome.
   `docs/dados_<tabela>.md` ajudam a entender o significado. Sintaxe Oracle.
 - **Desenhar ou montar um fluxo / demanda inteira**: leia `references/guias/desenho_fluxos.md` (formato da proposta e regras);
   procure um fluxo parecido em `references/fluxos/_INDICE.md` (marca grid, aprovação, lote, API, planilha); veja
+  `references/guias/exemplo_impressao_3d.md` (caso resolvido: aprovador errado, campo que não aparece; é uma solução possível, não a única, então consultar também o restante do material) e
   `references/guias/exemplo_lote_perfil_especialidade.md` para um exemplo completo de análise.
 - **Dúvida de conceito ou comportamento** (aprovação, ANS/ANO, chamada assíncrona, papéis, importação, mensagens, Timer/Regra,
   pesquisa de satisfação): `references/guias/aulas_resumo.md`, organizado por tema e com a fonte de cada afirmação.

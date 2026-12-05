@@ -54,6 +54,12 @@ Qualidade, que tem mais campos que a produção (inferência).
   trazer só pessoas. Três scripts dos fluxos usam `ATIVO = 'S'`, que não casa.
 - Matrícula repetida em `CAD_FUNCIONARIO_V`: **nenhuma** em produção (2026-12-03); em homologação havia 1.
 
+- **`PESSOA.NOME` e acentos** (produção, 2026-12-03, consultas do usuário): a base é **misturada**. A maioria está sem acento,
+  mas 89 linhas têm acento. A igualdade diferencia: um nome gravado sem acento não casa com o texto acentuado (retornou 0), e o
+  inverso também falha. Em filtro por nome, retirar o acento dos dois lados:
+  `TRANSLATE(UPPER(TRIM(P.NOME)), 'ÁÀÂÃÉÊÍÓÔÕÚÜÇ', 'AAAAEEIOOOUUC') = TRANSLATE(UPPER('NOME'), 'ÁÀÂÃÉÊÍÓÔÕÚÜÇ', 'AAAAEEIOOOUUC')`
+  (testada pelo usuário em produção, 2026-12-03: texto com acento achou o cadastro sem acento).
+
 ## Quantidade de linhas
 `PESSOA` 9.680 (2026-12-03); `CP_PESSOA` 5.648; `ORGAO` 788; `CAD_FUNCIONARIO_V` 13.873 (inclui desligados).
 Só parte dos funcionários tem cadastro no Supravizio (5.648 em `CP_PESSOA` contra 13.873 no RH): **uma

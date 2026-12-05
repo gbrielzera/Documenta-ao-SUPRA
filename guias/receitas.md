@@ -292,7 +292,31 @@ base: confira o tipo e os processos que usam um papel existente antes de editá-
 consulta use o papel por script (receita 7): `Atores.Adiciona(Pessoa.Carrega("Id", valor))`, com a consulta trazendo o
 identificador usado no `Carrega`.
 
+## 22. SQL: quantas OS abertas há em nome de uma pessoa
+[usuário, executada em produção em 2026-12-03, inclusive com o nome digitado com acento]
+`PESSOA.NOME` mistura cadastros com e sem acento (89 com acento): retirar o acento dos dois lados.
+```sql
+SELECT COUNT(*) AS OS_ABERTAS
+FROM OCORRENCIA O
+INNER JOIN PESSOA P ON P.ID_PESSOA = O.ID_CLIENTE
+WHERE O.ID_DOMAIN = 1
+  AND O.CLASSE_NEGOCIO = 'OrdemServico'
+  AND O.SITUACAO = 'Aberto'
+  AND TRANSLATE(UPPER(TRIM(P.NOME)), 'ÁÀÂÃÉÊÍÓÔÕÚÜÇ', 'AAAAEEIOOOUUC')
+    = TRANSLATE(UPPER('NOME DA PESSOA'), 'ÁÀÂÃÉÊÍÓÔÕÚÜÇ', 'AAAAEEIOOOUUC')
+```
+`ID_CLIENTE` = OS em que a pessoa é o cliente; para as que estão sob responsabilidade dela, usar `ID_RESPONSAVEL`
+(variação não executada). `Rascunho` não entra na contagem.
+
 ## 21. Combo alimentado por consulta: o que fica gravado
 [aula + doc] No script de recuperação de opções, `Itens = DB.ExecuteDataTable(...)`. Para campo do tipo **Inteiro**, a 1ª coluna da
 tabela é o identificador gravado e as seguintes são o texto exibido (`SELECT TO_CHAR(ID), NOME ...`). Lista fixa: opções
 separadas por `;` na propriedade do campo. Ao ler o valor depois (`OrdemServico["CAMPO"]`) você recebe o identificador, não o texto.
+
+## 23. Chamado vai para a pessoa errada, ou campo preenchido não aparece
+[usuário, correção confirmada em 2026-12-05] Passo a passo completo e consultas em `guias/exemplo_impressao_3d.md`.
+É uma solução possível, não a única: consultar também o fluxo em questão e o restante do material.
+- **Pessoa errada por unidade/área:** seguir a cadeia combo → Script Modificado (ID da pessoa, UOR) → papel; confirmar IDs no
+  banco; conferir listas com vírgula faltando.
+- **Campo não aparece/não registra:** campo presente em todas as telas? script que esconde ou grava por cima? é obrigatório?
+  Consultar as OS recentes para separar "não grava" de "não exibe".

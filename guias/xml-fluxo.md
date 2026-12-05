@@ -73,3 +73,5 @@ Só em fluxo de teste, numa cópia do arquivo, preservando BOM e quebras de linh
 - Desvio paralelo virou exclusivo trocando `Tipo` para `DataBasedExclusiveDecision`, com `ExpressaoComparacaoDecision` no
   gateway e `ValorComparacaoDecision` em cada `Emissor`; importou e a expressão executou.
 - Campos customizados, papéis e bibliotecas que vêm no XML são compartilhados: não os altere.
+- Alterar texto de `ScriptModificado` e trocar `<Obrigatorio>` de um campo de `false` para `true` funcionou [usuário, 2026-12-05];
+  ver `guias/exemplo_impressao_3d.md`.
